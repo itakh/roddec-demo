@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roddec · Sistem Pesanan & Produksi (Demo)</title>
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --y:#FFF100; --y-soft:#FFFBC2; --ink:#121212; --ink2:#2b2b2b; --mute:#6e6e6a; --mute2:#9a9a95;
+  --line:#E9E9E5; --bg:#F5F5F2; --card:#FFFFFF; --side:#121212;
+  --ok:#1E7B4F; --warn:#B86E00; --bad:#C23B2E;
+  --r:14px; --rs:10px;
+  --head:'Chakra Petch', 'Inter', system-ui, sans-serif;
+  --body:'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:14px;line-height:1.45;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+.h{font-family:var(--head);letter-spacing:.01em}
+.num{font-family:var(--head);font-variant-numeric:tabular-nums}
+.mute{color:var(--mute)} .small{font-size:12.5px} .tiny{font-size:11.5px}
+.row{display:flex;align-items:center;gap:10px} .col{display:flex;flex-direction:column;gap:8px}
+.between{justify-content:space-between} .wrap{flex-wrap:wrap} .grow{flex:1;min-width:0}
+.hide{display:none!important}
+
+/* ---------- demo bar ---------- */
+.demobar{position:sticky;top:0;z-index:95;height:30px;background:var(--y);color:var(--ink);font-size:12px;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 12px;font-weight:500;white-space:nowrap}
+.demobar button{background:var(--ink);color:#fff;border:0;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:600}
+
+/* ---------- login ---------- */
+.login{min-height:calc(100vh - 30px);display:grid;grid-template-columns:1.05fr 1fr}
+.login-brand{position:sticky;top:30px;align-self:start;height:calc(100vh - 30px);background:var(--y);display:flex;flex-direction:column;justify-content:space-between;padding:48px;overflow:hidden}
+.login-brand .disc{position:absolute;width:620px;height:620px;border-radius:50%;border:2px solid rgba(0,0,0,.08);right:-220px;bottom:-240px}
+.login-brand .disc.b{width:420px;height:420px;right:-120px;bottom:-140px}
+.login-brand img{width:260px;max-width:70%}
+.login-brand h1{font-family:var(--head);font-size:40px;line-height:1.05;margin:0 0 14px;max-width:440px}
+.login-brand p{max-width:420px;margin:0;font-size:15px;color:#2d2d00}
+.login-form{display:flex;align-items:center;justify-content:center;padding:40px 24px;background:#fff}
+.login-card{width:100%;max-width:400px}
+.login-card h2{font-family:var(--head);font-size:24px;margin:0 0 4px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.field label{font-size:12.5px;font-weight:600;color:var(--ink2)}
+.input,select.input,textarea.input{width:100%;border:1px solid var(--line);background:#fff;border-radius:var(--rs);padding:11px 12px;outline:none;transition:border-color .15s, box-shadow .15s}
+.input:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(18,18,18,.06)}
+textarea.input{min-height:78px;resize:vertical}
+.roles{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+.role-btn{display:flex;align-items:center;gap:10px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;transition:.15s}
+.role-btn:hover{border-color:var(--ink);transform:translateY(-1px)}
+.role-btn .ic{width:32px;height:32px;border-radius:9px;background:var(--bg);display:grid;place-items:center;flex:none}
+.role-btn b{display:block;font-size:13px} .role-btn span{font-size:11.5px;color:var(--mute)}
+.divider{display:flex;align-items:center;gap:10px;color:var(--mute2);font-size:11.5px;margin:22px 0 4px}
+.divider:before,.divider:after{content:"";flex:1;height:1px;background:var(--line)}
+.guide{margin-top:18px;background:var(--bg);border-radius:12px;padding:12px 14px;font-size:12.5px;color:var(--ink2)}
+.guide ol{margin:6px 0 0;padding-left:18px} .guide li{margin:3px 0}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:var(--rs);padding:10px 14px;font-weight:600;font-size:13.5px;transition:.15s;white-space:nowrap}
+.btn:hover{border-color:var(--ink)}
+.btn.pri{background:var(--y);border-color:var(--y);color:var(--ink)}
+.btn.pri:hover{background:#F2E400;border-color:#F2E400}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.ghost{border-color:transparent;background:transparent}
+.btn.ghost:hover{background:var(--bg)}
+.btn.sm{padding:7px 11px;font-size:12.5px}
+.btn.block{width:100%}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn svg{width:17px;height:17px}
+.iconbtn{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:#fff;display:grid;place-items:center}
+
+/* ---------- shell ---------- */
+.shell{display:grid;grid-template-columns:240px 1fr;min-height:calc(100vh - 30px)}
+.side{background:var(--side);color:#fff;padding:22px 14px;position:sticky;top:30px;height:calc(100vh - 30px);display:flex;flex-direction:column}
+.side .logo{padding:2px 8px 22px} .side .logo img{width:150px}
+.nav a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;color:#cfcfca;text-decoration:none;font-weight:500;margin-bottom:2px;cursor:pointer;position:relative}
+.nav a:hover{background:#1e1e1e;color:#fff}
+.nav a.on{background:#1f1f1f;color:#fff}
+.nav a.on:before{content:"";position:absolute;left:-14px;top:9px;bottom:9px;width:3px;border-radius:0 3px 3px 0;background:var(--y)}
+.nav a.on svg{color:var(--y)}
+.nav svg{width:19px;height:19px;flex:none}
+.nav .badge{margin-left:auto;background:var(--y);color:var(--ink);font-size:11px;font-weight:700;border-radius:999px;padding:1px 7px}
+.side .me{margin-top:auto;border-top:1px solid #262626;padding:14px 8px 0;display:flex;align-items:center;gap:10px}
+.avatar{width:34px;height:34px;border-radius:50%;background:var(--y);color:var(--ink);display:grid;place-items:center;font-weight:700;font-family:var(--head);flex:none;font-size:13px}
+.side .me .n{font-weight:600;font-size:13px} .side .me .r{font-size:11.5px;color:#9a9a95}
+.main{min-width:0}
+.topbar{display:flex;align-items:center;gap:12px;padding:18px 28px 6px}
+.topbar h1{font-family:var(--head);font-size:24px;margin:0;line-height:1.1}
+.topbar .sub{color:var(--mute);font-size:13px;margin-top:3px}
+.content{padding:14px 28px 40px;max-width:1240px}
+.mtop{display:none}
+.bottomnav{display:none}
+
+/* ---------- cards ---------- */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.card.flat{border:0}
+.card h3{font-family:var(--head);font-size:16px;margin:0 0 12px}
+.grid{display:grid;gap:14px}
+.grid>*{min-width:0}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))} .g3{grid-template-columns:repeat(3,minmax(0,1fr))} .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g-main{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.kpi{padding:16px 18px}
+.kpi .l{font-size:12px;color:var(--mute);font-weight:500}
+.kpi .v{font-family:var(--head);font-size:26px;font-weight:700;margin-top:4px;line-height:1.1}
+.kpi .d{font-size:12px;color:var(--mute);margin-top:4px}
+.kpi.hl{background:var(--ink);color:#fff;border-color:var(--ink)}
+.kpi.hl .l,.kpi.hl .d{color:#b9b9b4} .kpi.hl .v{color:var(--y)}
+.sec-title{display:flex;align-items:center;justify-content:space-between;margin:22px 0 10px}
+.sec-title h2{font-family:var(--head);font-size:17px;margin:0}
+
+/* ---------- pills ---------- */
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 9px;font-size:11.5px;font-weight:600;background:#F0F0EC;color:var(--ink2);white-space:nowrap}
+.pill.y{background:var(--y);color:var(--ink)}
+.pill.k{background:var(--ink);color:#fff}
+.pill .dot{width:6px;height:6px;border-radius:50%;background:currentColor}
+.pill.ok .dot{background:var(--ok)} .pill.warn .dot{background:var(--warn)} .pill.bad .dot{background:var(--bad)}
+.pill.late{background:#FBEAE7;color:var(--bad)}
+
+/* ---------- table ---------- */
+.tbl{width:100%;border-collapse:collapse}
+.tbl th{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);font-weight:600;text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+.tbl td{padding:12px;border-bottom:1px solid #F1F1EE;vertical-align:middle}
+.tbl tr.click{cursor:pointer} .tbl tr.click:hover td{background:#FAFAF7}
+.tbl .r{text-align:right}
+.tblwrap{overflow:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+
+/* ---------- chips/filter ---------- */
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:500;cursor:pointer}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip .c{opacity:.6;margin-left:4px}
+.search{position:relative;flex:1;min-width:200px}
+.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--mute)}
+.search input{padding-left:34px}
+
+/* ---------- order card (customer) ---------- */
+.ocard{display:flex;gap:14px;align-items:flex-start;cursor:pointer;transition:.15s}
+.ocard:hover{border-color:#cfcfca}
+.thumb{width:76px;height:76px;border-radius:12px;background:var(--bg);display:grid;place-items:center;flex:none;overflow:hidden}
+.thumb svg{width:68px;height:68px}
+.prog{height:6px;border-radius:99px;background:#EEEEEA;overflow:hidden;margin-top:8px}
+.prog i{display:block;height:100%;background:var(--ink);border-radius:99px}
+.prog.y i{background:var(--y);box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+
+/* ---------- stepper ---------- */
+.steps{position:relative;padding-left:4px}
+.step{display:flex;gap:14px;position:relative;padding-bottom:18px}
+.step:last-child{padding-bottom:0}
+.step:before{content:"";position:absolute;left:11px;top:24px;bottom:-2px;width:2px;background:#ECECE8}
+.step:last-child:before{display:none}
+.step.done:before{background:var(--ink)}
+.step .b{width:24px;height:24px;border-radius:50%;border:2px solid #DADAD5;background:#fff;flex:none;display:grid;place-items:center;z-index:1}
+.step.done .b{background:var(--ink);border-color:var(--ink);color:#fff}
+.step.now .b{background:var(--y);border-color:var(--ink)}
+.step.now .b:after{content:"";width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.step .b svg{width:13px;height:13px}
+.step .t{font-weight:600;font-size:13.5px}
+.step.todo .t{color:var(--mute2);font-weight:500}
+.step .m{font-size:12px;color:var(--mute)}
+.hsteps{display:flex;gap:4px;margin-top:10px}
+.hsteps i{flex:1;height:5px;border-radius:9px;background:#ECECE8}
+.hsteps i.d{background:var(--ink)} .hsteps i.n{background:var(--y);box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+
+/* ---------- misc blocks ---------- */
+.banner{display:flex;gap:12px;align-items:center;border-radius:var(--r);padding:14px 16px;background:var(--y-soft);border:1px solid #F2EA8C}
+.banner.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.banner.gray{background:#F0F0EC;border-color:#E6E6E1}
+.banner .ic{width:36px;height:36px;border-radius:10px;background:var(--y);display:grid;place-items:center;flex:none;color:var(--ink)}
+.banner.gray .ic{background:#fff}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:13px}
+.kv dt{color:var(--mute)} .kv dd{margin:0;text-align:right;font-weight:500}
+.sizes{display:flex;flex-wrap:wrap;gap:6px}
+.sz{border:1px solid var(--line);border-radius:9px;padding:5px 9px;font-size:12px;background:#fff}
+.sz b{font-family:var(--head);margin-left:4px}
+.sizegrid{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+.sizegrid label{display:flex;flex-direction:column;gap:3px;font-size:11px;font-weight:600;color:var(--mute);text-align:center}
+.sizegrid input{text-align:center;padding:8px 4px}
+.photo{display:flex;gap:10px;justify-content:center;background:linear-gradient(180deg,#F3F3EF,#E9E9E4);border-radius:12px;padding:14px;position:relative}
+.photo .tag{position:absolute;left:10px;top:10px;background:rgba(255,255,255,.85);border-radius:999px;font-size:11px;padding:3px 8px;font-weight:600}
+.mock{background:var(--bg);border-radius:12px;display:grid;place-items:center;padding:14px}
+.list-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #F1F1EE}
+.list-row:last-child{border-bottom:0}
+.hbar{display:flex;align-items:center;gap:10px;margin:9px 0;font-size:13px}
+.hbar .lab{width:150px;flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hbar .track{flex:1;height:10px;background:#F0F0EC;border-radius:99px;overflow:hidden}
+.hbar .track i{display:block;height:100%;background:var(--ink);border-radius:99px}
+.hbar .track i.y{background:var(--y);box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.hbar .val{width:70px;text-align:right;font-family:var(--head);font-weight:600}
+.empty{text-align:center;padding:36px 16px;color:var(--mute)}
+.empty .ic{width:52px;height:52px;border-radius:14px;background:var(--bg);display:grid;place-items:center;margin:0 auto 10px}
+.counter{display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;width:max-content}
+.counter button{width:52px;height:52px;border:0;background:#fff;font-size:22px;font-weight:600}
+.counter button:active{background:var(--bg)}
+.counter .v{min-width:90px;text-align:center;font-family:var(--head);font-size:26px;font-weight:700;border-left:1px solid var(--line);border-right:1px solid var(--line);line-height:52px}
+.qcard{cursor:pointer;transition:.15s}
+.qcard:hover{border-color:#cfcfca}
+.audit{font-size:12.5px}
+.audit .list-row{align-items:flex-start}
+.audit .t{color:var(--mute);font-size:11.5px;white-space:nowrap;width:110px;flex:none}
+
+/* ---------- drawer / modal ---------- */
+.overlay{position:fixed;inset:30px 0 0 0;background:rgba(18,18,18,.38);z-index:80;display:flex;justify-content:flex-end;animation:fade .15s}
+.drawer{width:min(620px,100%);height:100%;background:var(--bg);overflow:auto;animation:slide .2s ease-out;display:flex;flex-direction:column}
+.drawer-head{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:14px 18px;display:flex;align-items:center;gap:12px;z-index:2}
+.drawer-body{padding:16px 18px 40px;display:flex;flex-direction:column;gap:12px}
+.modal-wrap{position:fixed;inset:30px 0 0 0;background:rgba(18,18,18,.42);z-index:90;display:flex;align-items:center;justify-content:center;padding:16px;animation:fade .15s}
+.modal{background:#fff;border-radius:18px;width:min(520px,100%);max-height:calc(100vh - 32px);overflow:auto;animation:pop .18s ease-out}
+.modal.wide{width:min(760px,100%)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 6px}
+.modal-head h3{font-family:var(--head);margin:0;font-size:18px}
+.modal-body{padding:8px 18px 18px}
+.modal-foot{display:flex;gap:8px;justify-content:flex-end;padding:12px 18px 18px}
+@keyframes fade{from{opacity:0}} @keyframes slide{from{transform:translateX(40px);opacity:.4}} @keyframes pop{from{transform:scale(.97);opacity:0}}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:11px 16px;border-radius:12px;font-size:13px;font-weight:500;z-index:100;display:flex;gap:10px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.18);animation:pop .2s}
+.toast svg{color:var(--y);width:18px;height:18px}
+
+/* ---------- documents (invoice, SPJ) ---------- */
+.doc{font-size:12.5px}
+.doc .dh{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:12px}
+.doc .dh img{width:150px}
+.doc table{width:100%;border-collapse:collapse;margin:8px 0}
+.doc th{background:var(--ink);color:#fff;text-align:left;padding:7px 8px;font-size:11px;font-weight:600}
+.doc td{padding:7px 8px;border-bottom:1px solid var(--line)}
+.doc .tot{display:grid;grid-template-columns:1fr auto;gap:4px 18px;max-width:280px;margin-left:auto;margin-top:8px}
+.doc .tot .big{font-family:var(--head);font-size:16px;font-weight:700}
+.spj-dead{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--ink);margin-bottom:10px}
+.spj-dead div{padding:7px 9px;border-right:1px solid var(--ink)}
+.spj-dead div:last-child{border-right:0}
+.spj-dead b{display:block;font-family:var(--head);font-size:14px}
+.spj-dead .y{background:var(--y)}
+.spj-main{display:grid;grid-template-columns:170px 1fr 110px;gap:16px;align-items:start}
+.spj-qr{text-align:center}
+@media (max-width:900px){.spj-main{grid-template-columns:110px 1fr}.spj-qr{grid-column:1/-1;display:flex;align-items:center;gap:12px;text-align:left}}
+
+/* ---------- chart ---------- */
+.chart svg{width:100%;height:auto;display:block}
+
+/* ---------- responsive ---------- */
+@media (max-width: 1100px){ .g4{grid-template-columns:repeat(2,minmax(0,1fr))} .g-main{grid-template-columns:1fr} }
+@media (max-width: 900px){
+  .login{grid-template-columns:1fr}
+  .login-brand{padding:28px 22px 30px;min-height:auto;position:relative;top:0;height:auto}
+  .demobar{font-size:11px;gap:8px;padding:0 10px}
+  .demobar .dtxt{display:none}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .kpis .kpi:first-child{grid-column:1/-1}
+  .login-brand h1{font-size:28px;margin-top:26px}
+  .login-brand img{width:190px}
+  .login-form{padding:26px 18px 40px}
+  .shell{grid-template-columns:1fr}
+  .side{display:none}
+  .mtop{display:flex;align-items:center;gap:10px;background:var(--ink);color:#fff;padding:12px 16px;position:sticky;top:30px;z-index:40}
+  .mtop img{height:26px}
+  .mtop .t{font-family:var(--head);font-weight:600;font-size:16px}
+  .mtop .avatar{width:30px;height:30px;font-size:12px;margin-left:auto}
+  .topbar{padding:16px 16px 2px} .topbar h1{font-size:21px}
+  .content{padding:12px 16px 100px}
+  .bottomnav{display:flex;position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);z-index:50;padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+  .bottomnav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;font-weight:600;color:var(--mute);padding:5px 2px;border-radius:12px;cursor:pointer;text-decoration:none}
+  .bottomnav a svg{width:21px;height:21px}
+  .bottomnav a.on{color:var(--ink)}
+  .bottomnav a.on .bi{background:var(--y)}
+  .bottomnav .bi{width:46px;height:28px;border-radius:999px;display:grid;place-items:center}
+  .g2,.g3{grid-template-columns:1fr}
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpi .v{font-size:21px}
+  .drawer{width:100%}
+  .sizegrid{grid-template-columns:repeat(4,1fr)}
+  .hide-m{display:none!important}
+  .tbl.resp thead{display:none}
+  .tbl.resp tr{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:12px;border-bottom:1px solid #F1F1EE}
+  .tbl.resp td{border:0;padding:0}
+  .tbl.resp td.hm{display:none}
+  .modal-wrap{align-items:flex-end;padding:0}
+  .modal{border-radius:18px 18px 0 0;max-height:92vh;width:100%}
+  .hbar .lab{width:110px}
+}
+@media (min-width: 901px){ .show-m{display:none!important} }
+
+@media print{
+  body *{visibility:hidden}
+  .printable,.printable *{visibility:visible}
+  .printable{position:absolute;left:0;top:0;width:100%;padding:10mm}
+  .modal-wrap{background:none}
+}
+</style>
+</head>
+<body>
+<div class="demobar"><span>DEMO<span class="dtxt"> · semua data adalah contoh</span></span><button data-act="switchRole">Ganti peran</button><button data-act="resetDemo">Reset data</button></div>
+<div id="app"></div>
+<div id="layer"></div>
+
+<script>
+/* =========================================================
+   RODDEC · DEMO SISTEM PESANAN & PRODUKSI
+   Semua data di bawah adalah DATA CONTOH (dummy).
+   ========================================================= */
+const LOGO_B = 'data:image/png;base64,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', LOGO_W = 'data:image/png;base64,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', ICON_W = 'data:image/png;base64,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';
+const TODAY = new Date(2026, 11, 3, 10, 0);
+
+/* ---------- icons ---------- */
+const I = (d, extra='') => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ${extra}>${d}</svg>`;
+const IC = {
+  home: I('<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/>'),
+  list: I('<path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/>'),
+  plus: I('<path d="M12 5v14M5 12h14"/>'),
+  user: I('<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'),
+  users: I('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1-3.5 3.5-5 6.5-5s5.5 1.5 6.5 5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 15c2 .6 3.3 2.2 3.8 5"/>'),
+  wallet: I('<rect x="3" y="6" width="18" height="14" rx="2.5"/><path d="M3 10h18"/><path d="M16 15h2"/><path d="M6 6l9-3 1.5 3"/>'),
+  chart: I('<path d="M3 21h18"/><rect x="5" y="11" width="3" height="7" rx="1"/><rect x="10.5" y="6" width="3" height="12" rx="1"/><rect x="16" y="13" width="3" height="5" rx="1"/>'),
+  box: I('<path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/>'),
+  scissors: I('<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.2 8.2 20 20M8.2 15.8 20 4"/>'),
+  printer: I('<path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/>'),
+  truck: I('<path d="M2 6h12v10H2z"/><path d="M14 9h4l4 4v3h-8"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/>'),
+  qr: I('<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/>'),
+  bell: I('<path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/>'),
+  out: I('<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5M21 12H9"/>'),
+  search: I('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'),
+  check: I('<path d="m5 12.5 4.5 4.5L19 7"/>', 'stroke-width="2.6"'),
+  camera: I('<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>'),
+  file: I('<path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/>'),
+  upload: I('<path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v4h16v-4"/>'),
+  x: I('<path d="M6 6l12 12M18 6 6 18"/>'),
+  arrow: I('<path d="M5 12h14M13 6l6 6-6 6"/>'),
+  back: I('<path d="M19 12H5M11 6l-6 6 6 6"/>'),
+  clock: I('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'),
+  link: I('<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>'),
+  shield: I('<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>'),
+  eye: I('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'),
+  coin: I('<circle cx="12" cy="12" r="9"/><path d="M14.5 9c-.5-1-1.5-1.5-2.5-1.5-1.5 0-2.5.8-2.5 2s1 1.7 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6v1.5M12 16.5V18"/>'),
+  alert: I('<path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.01"/>'),
+  history: I('<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/>'),
+  shirt: I('<path d="M8 3 3 6l2 5 3-1v11h8V10l3 1 2-5-5-3c-.5 1.5-2 2.5-4 2.5S8.5 4.5 8 3z"/>'),
+  print2: I('<path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/>'),
+  whatsapp: I('<path d="M4 20l1.3-4A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/>'),
+};
+
+/* ---------- master data (contoh) ---------- */
+const STAGES = [
+  {k:'masuk', n:'Pesanan masuk', desc:'Pesanan diterima admin'},
+  {k:'acc', n:'ACC desain', desc:'Mockup dikirim, menunggu persetujuan'},
+  {k:'spj', n:'SPJ terbit', desc:'Masuk antrean produksi'},
+  {k:'print', n:'Print', desc:'Desain dicetak ke kertas sublimasi', pcs:true},
+  {k:'press', n:'Press', desc:'Desain dipindahkan ke kain dengan mesin press', pcs:true},
+  {k:'jahit', n:'Jahit', desc:'Dijahit oleh tim konveksi', pcs:true},
+  {k:'qc', n:'QC & packing', desc:'Diperiksa dan dikemas'},
+  {k:'foto', n:'Foto produk', desc:'Foto barang jadi diunggah'},
+  {k:'kirim', n:'Dikirim', desc:'Dalam perjalanan'},
+  {k:'selesai', n:'Diterima', desc:'Pesanan selesai'},
+];
+const SI = Object.fromEntries(STAGES.map((s,i)=>[s.k,i]));
+const SIZES = ['ANAK','XXXS','XXS','XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL','8XL','10XL','11XL'];
+const JENIS = {'O-Neck Pendek':110000,'O-Neck Panjang':130000,'V-Neck Pendek':115000,'Wangki Kancing Pendek':130000,'Wangki Resleting Panjang':150000,'Double V Pendek':125000,'Singlet':95000,'Jaket Hoodie':270000};
+const BAHAN = {'Premium':0,'Polycool':20000,'Spandek':15000,'Micro':10000,'Tactical':25000};
+const PRINTERS = ['Printer 1','Printer 2','Printer 3'];
+const VENDORS = ['Pak Dadang','Kang Asep','Pak Ujang'];
+const KURIR = ['J&T Express','JNE','SiCepat','Diambil di workshop'];
+const COLORS = [['#121212','#FFF100'],['#0E3B7A','#FFFFFF'],['#B3171D','#121212'],['#0F5C3A','#F2F2F2'],['#F2F2F2','#121212'],['#5B2A86','#FFC400'],['#1E1E1E','#E33B2E'],['#0A7CA8','#FFFFFF'],['#F07C00','#121212'],['#2F3B2F','#C9B26B']];
+
+const STAFF = {
+  admin:{id:'s1', nama:'Rina', label:'Admin / CS'},
+  produksi:{id:'s2', nama:'Fajar', label:'Operator print & press'},
+  vendor:{id:'s3', nama:'Pak Dadang', label:'Vendor jahit'},
+  gudang:{id:'s4', nama:'Wawan', label:'Gudang & pengiriman'},
+  owner:{id:'s5', nama:'Owner', label:'Pemilik usaha'},
+};
+
+/* ---------- seeded random ---------- */
+let SEED = 20261203;
+const rnd = () => { SEED = (SEED * 16807) % 2147483647; return (SEED - 1) / 2147483646; };
+const pick = a => a[Math.floor(rnd() * a.length)];
+const between = (a,b) => a + Math.floor(rnd() * (b - a + 1));
+
+/* ---------- helpers ---------- */
+const rp = n => 'Rp' + Math.round(n).toLocaleString('id-ID');
+const rpk = n => n >= 1e9 ? 'Rp' + (n/1e9).toLocaleString('id-ID',{maximumFractionDigits:2}) + ' M' : n >= 1e6 ? 'Rp' + (n/1e6).toLocaleString('id-ID',{maximumFractionDigits:1}) + ' jt' : rp(n);
+const BULAN = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+const HARI = ['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'];
+const d2 = n => String(n).padStart(2,'0');
+const toD = s => { const [y,m,d] = s.slice(0,10).split('-').map(Number); return new Date(y, m-1, d); };
+const iso = dt => `${dt.getFullYear()}-${d2(dt.getMonth()+1)}-${d2(dt.getDate())}`;
+const fmtD = s => { const d = toD(s); return `${d2(d.getDate())} ${BULAN[d.getMonth()]} ${d.getFullYear()}`; };
+const fmtDs = s => { const d = toD(s); return `${d.getDate()} ${BULAN[d.getMonth()]}`; };
+const fmtDT = s => `${fmtDs(s)}, ${s.slice(11,16)}`;
+const addDays = (s, n) => { let d = toD(s), c = 0; while (c < n) { d.setDate(d.getDate()+1); if (d.getDay() !== 0) c++; } return iso(d); };
+const nowStamp = () => { const t = new Date(); return `${iso(TODAY)} ${d2(t.getHours())}:${d2(t.getMinutes())}`; };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const initials = n => n.replace(/^(Bapak|Ibu|Kak|Om|Kang|Coach|Pak|Bu|Reseller)\s+/,'').split(' ').map(w=>w[0]).slice(0,2).join('').toUpperCase();
+
+/* ---------- build dummy dataset ---------- */
+function buildData(){
+  SEED = 20261203;
+  const customers = [
+    {id:'c1', nama:'Bapak Hendra Gunawan', hp:'0812-0000-1101', kota:'Cimahi'},
+    {id:'c2', nama:'Kak Salsa Putri', hp:'0812-0000-1102', kota:'Bandung'},
+    {id:'c3', nama:'Bapak Rizal Maulana', hp:'0812-0000-1103', kota:'Padalarang'},
+    {id:'c4', nama:'Ibu Wulan Sari', hp:'0812-0000-1104', kota:'Bandung'},
+    {id:'c5', nama:'Coach Andi Pratama', hp:'0812-0000-1105', kota:'Lembang'},
+    {id:'c6', nama:'Bapak Teguh Santoso', hp:'0812-0000-1106', kota:'Garut'},
+    {id:'c7', nama:'Kak Nadia Rahma', hp:'0812-0000-1107', kota:'Sumedang'},
+    {id:'c8', nama:'Bapak Imam Fauzi', hp:'0812-0000-1108', kota:'Cianjur'},
+    {id:'c9', nama:'Om Bayu Saputra', hp:'0812-0000-1109', kota:'Bekasi'},
+    {id:'c10', nama:'Bapak Agus Setiawan', hp:'0812-0000-1110', kota:'Bogor'},
+    {id:'c11', nama:'Kang Rudi Hartono', hp:'0812-0000-1111', kota:'Bandung'},
+    {id:'c12', nama:'Ibu Lestari Dewi', hp:'0812-0000-1112', kota:'Subang'},
+  ];
+  const resellers = [
+    {id:'r1', nama:'Reseller Yusuf', kode:'YSF15', fee:15000, hp:'0812-0000-2201', kota:'Tasikmalaya', bank:'BRI ••• 4421'},
+    {id:'r2', nama:'Reseller Dina', kode:'DNA10', fee:10000, hp:'0812-0000-2202', kota:'Purwakarta', bank:'BCA ••• 0912'},
+    {id:'r3', nama:'Reseller Arif', kode:'ARF10', fee:10000, hp:'0812-0000-2203', kota:'Karawang', bank:'Mandiri ••• 7730'},
+  ];
+  const teams = ['Jersey Futsal Garuda Muda','Jersey Lari Cimahi Runners','Jersey Gowes Bandung Barat','Seragam Trail Lembang','Jersey Alumni SMA Angkatan 09','Jersey Turnamen Antar RT','Jersey Voli Putri Mekar','Jersey Mancing Saguling','Hoodie Panitia Expo Kampus','Singlet Basket Elang','Jersey PB Sinar Badminton','Jersey Esport Nusantara','Polo Kantor Desa Mekarsari','Jersey Pelatih Akademi Bola','Jersey Panahan Kirana','Jersey Touring Club Priangan','Jersey Senam Ibu-Ibu Melati','Jersey Futsal Kantor Pajak','Jersey Sepeda Santai HUT RI','Jersey Tim Mini Soccer Juara'];
+  const special = ['Jersey Futsal Garuda Muda','Jersey Lari Cimahi Runners','Jersey Gowes Bandung Barat','Jersey Alumni SMA Angkatan 09','Jersey Pelatih Akademi Bola','Jersey Tim Mini Soccer Juara','Jersey PB Sinar Badminton','Jersey Esport Nusantara','Jersey Touring Club Priangan','Jersey Senam Ibu-Ibu Melati','Jersey Voli Putri Mekar','Jersey Futsal Kantor Pajak','Jersey Sepeda Santai HUT RI','Hoodie Panitia Expo Kampus'];
+  const extra = ['Jersey Futsal Remaja Masjid','Jersey Bola Desa Cikalong','Jersey Lari Pagi Sabtu','Jersey Gowes Ciwidey','Jersey Basket SMP 2','Jersey Turnamen Agustusan','Jersey Futsal Alumni Pondok','Jersey Tenis Meja Rajawali','Jersey Mini Soccer Kantor','Jersey Komunitas Jeep','Jersey Paguyuban Ojol','Jersey Takraw Pemuda','Jersey Lari Trail Burangrang','Jersey Pecinta Alam Gunung','Jersey Bulu Tangkis RW 05','Jersey Panitia Jalan Sehat','Jersey Klub Catur Kota','Jersey Senam Lansia Ceria','Jersey Futsal Karang Taruna','Jersey Voli Pantai Pangandaran','Jersey Gowes Lintas Priangan','Jersey Sepakbola Veteran','Jersey Klub Memanah Satria','Jersey Futsal Bengkel Jaya','Jersey Seragam Marching Band','Jersey Turnamen Antar Kampus','Jersey Klub Renang Tirta'];
+  const pool = [...teams, ...extra].filter(t => !special.includes(t));
+  let ti = 0; const nextTeam = () => { const n = pool[ti % pool.length] + (ti >= pool.length ? ' (Tambahan)' : ''); ti++; return n; };
+  const notes = ['Pakai nama dan nomor punggung','Nama di dada kanan','Tanpa label size Roddec (custom)','Pakai bisban custom','Logo sponsor di lengan kanan','Plastik polos','Nama di bawah nomor punggung',''];
+  const orders = [];
+  let spjNo = 3040, ordNo = 1200;
+  const mk = (cfg) => {
+    const tgl = cfg.tgl;
+    const jenis = cfg.jenis || pick(Object.keys(JENIS));
+    const bahan = cfg.bahan || (jenis === 'Jaket Hoodie' ? 'Micro' : pick(['Premium','Premium','Premium','Polycool','Polycool','Spandek','Tactical']));
+    const sizes = cfg.sizes || (() => { const s = {}; const n = between(1,5); const pool = ['S','M','L','XL','2XL','M','L']; for (let i=0;i<n;i++){ const k = pick(pool); s[k] = (s[k]||0) + between(1,8); } if (rnd() < .2) s['ANAK'] = between(1,4); return s; })();
+    const harga = JENIS[jenis] + BAHAN[bahan];
+    const items = [{jenis, bahan, sizes, harga}];
+    if (cfg.items) items.splice(0, 1, ...cfg.items);
+    const o = {
+      id: 'ORD-' + (++ordNo), spj: null, tgl, pemesan: cfg.pemesan, reseller: cfg.reseller || null, viaKode: !!cfg.viaKode,
+      nama: cfg.nama || nextTeam(), items, catatan: cfg.catatan ?? pick(notes), printer: null, vendor: null,
+      stage: 0, prog: {print:0, press:0, jahit:0}, history: [], payments: [], ongkir: cfg.ongkir ?? (rnd() < .5 ? pick([18000,24000,32000,45000]) : 0),
+      resi: null, color: cfg.color || pick(COLORS), acc: 'belum', revisi: [], foto: false, sumber: cfg.sumber || pick(['WhatsApp','WhatsApp','Instagram','Aplikasi','Marketplace']),
+      lini: cfg.lini || (rnd() < .85 ? 'Printing 1 & 2' : 'Printing 3'), feeCair: false,
+    };
+    o.dl = cfg.dl || { pp: addDays(tgl, 4), jahit: addDays(tgl, 8), kirim: addDays(tgl, 11) };
+    const target = cfg.stage;
+    let t = toD(tgl); t.setHours(8 + between(0,3), between(0,59));
+    const stamp = (addH) => { t = new Date(t.getTime() + addH*3600e3); if (t > TODAY) t = new Date(TODAY.getTime() - between(5,120)*60e3); return `${iso(t)} ${d2(t.getHours())}:${d2(t.getMinutes())}`; };
+    const who = {masuk:'Admin Rina', acc:'Customer', spj:'Admin Rina', print:'Fajar (print)', press:'Fajar (press)', jahit:'', qc:'Wawan (gudang)', foto:'Wawan (gudang)', kirim:'Wawan (gudang)', selesai:'Customer'};
+    o.history.push({s:0, t: stamp(0), by: o.sumber === 'Aplikasi' ? 'Customer (aplikasi)' : 'Admin Rina'});
+    const tot = total(o);
+    for (let i = 1; i <= target; i++){
+      if (i === SI.acc) { o.acc = 'disetujui'; }
+      if (i === SI.spj) {
+        o.spj = (o.lini === 'Printing 3' ? (++spjNo) + '/M3/26' : (++spjNo) + '/2026');
+        o.printer = cfg.printer || (o.lini === 'Printing 3' ? 'Printer 3' : pick(['Printer 1','Printer 2']));
+        o.vendor = cfg.vendor || pick(VENDORS);
+        // DP sebelum SPJ
+        const dp = Math.round(tot * pick([.3,.4,.5]) / 10000) * 10000;
+        o.payments.push({id:'PAY-'+between(1000,9999), tgl: stamp(-1).slice(0,10), jml: cfg.lunasAwal ? tot : dp, metode: pick(['Transfer BSI','Transfer BCA','Tunai']), status:'verified', bukti:true, oleh:'Admin Rina'});
+      }
+      if (i === SI.foto) o.foto = true;
+      if (i === SI.kirim) {
+        const paid = paidOf(o);
+        if (paid < tot) o.payments.push({id:'PAY-'+between(1000,9999), tgl: stamp(-1).slice(0,10), jml: tot - paid, metode: pick(['Transfer BSI','Transfer BCA']), status:'verified', bukti:true, oleh:'Admin Rina'});
+        const k = pick(KURIR.slice(0,3)); o.resi = {kurir:k, no: (k==='JNE'?'JNE':k==='SiCepat'?'SCP':'JT') + String(between(100000000,999999999))};
+      }
+      const h = i <= SI.spj ? between(2,10) : between(6,20);
+      o.history.push({s:i, t: stamp(h), by: i===SI.jahit ? o.vendor : (who[STAGES[i].k] || 'Admin Rina')});
+    }
+    o.stage = target;
+    const q = qty(o);
+    ['print','press','jahit'].forEach(k => { const si = SI[k]; o.prog[k] = target > si ? q : target === si ? (cfg.partial ?? Math.floor(q * (0.2 + rnd()*0.6))) : 0; });
+    if (target === SI.acc) o.acc = cfg.acc || 'menunggu';
+    if (target === SI.foto && (cfg.fotoBelum || (cfg.fotoBelum === undefined && rnd() < .4))) o.foto = false;
+    if (cfg.pendingPay) o.payments.push({id:'PAY-'+between(1000,9999), tgl: iso(TODAY), jml: cfg.pendingPay, metode:'Transfer BSI', status:'pending', bukti:true, oleh:'Customer'});
+    if (cfg.extraPaid) o.payments.push({id:'PAY-'+between(1000,9999), tgl: stamp(-2).slice(0,10), jml: cfg.extraPaid, metode:'Transfer BCA', status:'verified', bukti:true, oleh:'Admin Rina'});
+    if (target === SI.selesai && o.reseller) o.feeCair = rnd() < .5;
+    orders.push(o);
+    return o;
+  };
+  // ---- generated history (Nov 2 – Dec 3) ----
+  const allCust = customers.map(c=>c.id).filter(id => id !== 'c1');
+  for (let i = 0; i < 46; i++){
+    const day = between(2, 33); // 2 Nov .. 3 Des
+    const d = new Date(2026, 10, day); if (d.getDay() === 0) d.setDate(d.getDate()+1);
+    if (d > TODAY) d.setTime(TODAY.getTime());
+    const age = Math.round((TODAY - d) / 864e5);
+    let st = age >= 14 ? 9 : age >= 11 ? pick([8,9,9]) : age >= 9 ? pick([6,7,8]) : age >= 7 ? pick([5,5,6]) : age >= 5 ? pick([4,5]) : age >= 3 ? pick([2,3,4]) : age >= 1 ? pick([1,2,3]) : pick([0,1]);
+    const isRes = rnd() < .38;
+    const r = isRes ? pick(resellers) : null;
+    mk({tgl: iso(d), stage: st, pemesan: isRes ? r.id : pick(allCust), reseller: isRes ? r.id : null, lunasAwal: st >= 2 && rnd() < .25, partial: undefined});
+  }
+  // ---- akun demo customer (Bapak Hendra) ----
+  mk({tgl:'2026-11-10', stage:9, pemesan:'c1', nama:'Jersey Futsal Garuda Muda', jenis:'O-Neck Pendek', bahan:'Polycool', sizes:{M:6,L:5,XL:3}, color:['#121212','#FFF100'], catatan:'Pakai nama dan nomor punggung', sumber:'WhatsApp'});
+  mk({tgl:'2026-11-25', stage:5, pemesan:'c1', nama:'Jersey Lari Cimahi Runners', jenis:'V-Neck Pendek', bahan:'Premium', sizes:{S:4,M:10,L:8,XL:4,'2XL':2}, color:['#0A7CA8','#FFFFFF'], catatan:'Nama di dada kanan, plastik polos', partial:17, sumber:'Aplikasi'});
+  mk({tgl:'2026-12-02', stage:1, pemesan:'c1', nama:'Jersey Gowes Bandung Barat', jenis:'Wangki Resleting Panjang', bahan:'Tactical', sizes:{M:4,L:6,XL:2}, color:['#F07C00','#121212'], catatan:'Logo komunitas di dada kiri, nama di punggung', acc:'menunggu', ongkir:24000, sumber:'Aplikasi'});
+  mk({tgl:'2026-11-20', stage:8, pemesan:'c1', nama:'Jersey Alumni SMA Angkatan 09', jenis:'O-Neck Panjang', bahan:'Premium', sizes:{M:8,L:9,XL:5,'2XL':2}, color:['#0E3B7A','#FFFFFF'], catatan:'Nama di bawah nomor punggung', sumber:'WhatsApp'});
+  // ---- skenario khusus untuk admin & staf ----
+  mk({tgl:'2026-12-01', stage:1, pemesan:'c5', nama:'Jersey Pelatih Akademi Bola', jenis:'Wangki Kancing Pendek', bahan:'Polycool', sizes:{L:6,XL:4}, acc:'disetujui', pendingPay:500000});
+  mk({tgl:'2026-11-27', stage:7, pemesan:'c9', nama:'Jersey Tim Mini Soccer Juara', jenis:'O-Neck Pendek', bahan:'Premium', sizes:{M:5,L:6,XL:4}, fotoBelum:true});
+  mk({tgl:'2026-11-26', stage:6, pemesan:'c11', nama:'Jersey PB Sinar Badminton', jenis:'O-Neck Pendek', bahan:'Polycool', sizes:{M:4,L:4,XL:2}});
+  mk({tgl:'2026-11-26', stage:3, pemesan:'r1', reseller:'r1', nama:'Jersey Esport Nusantara', jenis:'O-Neck Pendek', bahan:'Polycool', sizes:{S:3,M:12,L:10,XL:5}, partial:8, printer:'Printer 1', vendor:'Pak Dadang'});
+  mk({tgl:'2026-11-24', stage:5, pemesan:'r1', reseller:'r1', nama:'Jersey Touring Club Priangan', jenis:'Wangki Resleting Panjang', bahan:'Tactical', sizes:{M:6,L:8,XL:6,'2XL':4}, partial:9, vendor:'Pak Dadang'});
+  mk({tgl:'2026-11-29', stage:4, pemesan:'c4', nama:'Jersey Senam Ibu-Ibu Melati', jenis:'V-Neck Pendek', bahan:'Spandek', sizes:{M:10,L:12,XL:8}, partial:14, printer:'Printer 2', vendor:'Pak Dadang'});
+  mk({tgl:'2026-12-03', stage:0, pemesan:'c7', nama:'Jersey Voli Putri Mekar', jenis:'V-Neck Pendek', bahan:'Premium', sizes:{S:6,M:6}, sumber:'Aplikasi'});
+  mk({tgl:'2026-12-03', stage:0, pemesan:'r2', reseller:'r2', nama:'Jersey Futsal Kantor Pajak', jenis:'O-Neck Pendek', bahan:'Premium', sizes:{M:5,L:5,XL:2}, sumber:'Aplikasi'});
+  mk({tgl:'2026-11-30', stage:2, pemesan:'c3', nama:'Jersey Sepeda Santai HUT RI', jenis:'O-Neck Pendek', bahan:'Premium', sizes:{M:15,L:12,XL:6,ANAK:8}, printer:'Printer 1'});
+  mk({tgl:'2026-12-02', stage:0, pemesan:'c2', reseller:'r2', viaKode:true, nama:'Hoodie Panitia Expo Kampus', jenis:'Jaket Hoodie', bahan:'Micro', sizes:{M:8,L:7,XL:3}, sumber:'Aplikasi'});
+  orders.sort((a,b) => (b.tgl + b.id).localeCompare(a.tgl + a.id));
+  const audit = [
+    {t:'2026-12-03 09:41', by:'Admin Rina', msg:'Memverifikasi pembayaran Rp1.200.000 untuk Jersey Touring Club Priangan'},
+    {t:'2026-12-03 09:12', by:'Fajar (print)', msg:'Mencatat 8 pcs selesai print pada Jersey Esport Nusantara'},
+    {t:'2026-12-03 08:55', by:'Pak Dadang', msg:'Mencatat 9 pcs selesai jahit pada Jersey Touring Club Priangan'},
+    {t:'2026-12-02 16:20', by:'Admin Rina', msg:'Mengubah harga Jersey Gowes Bandung Barat: Rp170.000 → Rp175.000 per pcs'},
+    {t:'2026-12-02 15:03', by:'Wawan (gudang)', msg:'Mengisi resi JNE untuk Jersey Alumni SMA Angkatan 09'},
+  ];
+  const notaFee = [
+    {no:'FEE-101', tgl:'2026-11-28', reseller:'r1', jml: 1260000, status:'Cair'},
+    {no:'FEE-100', tgl:'2026-11-14', reseller:'r2', jml: 540000, status:'Cair'},
+  ];
+  return {customers, resellers, orders, audit, notaFee, invSeq: 404, spjSeq: spjNo, ordSeq: ordNo, notif: {}};
+}
+
+/* ---------- derived values ---------- */
+function qtyItem(it){ return Object.values(it.sizes).reduce((a,b)=>a+(+b||0),0); }
+function qty(o){ return o.items.reduce((a,it)=>a+qtyItem(it),0); }
+function subtotal(o){ return o.items.reduce((a,it)=>a+qtyItem(it)*it.harga,0); }
+function total(o){ return subtotal(o) + (o.ongkir||0); }
+function paidOf(o){ return o.payments.filter(p=>p.status==='verified').reduce((a,p)=>a+p.jml,0); }
+function pendingOf(o){ return o.payments.filter(p=>p.status==='pending').reduce((a,p)=>a+p.jml,0); }
+function sisa(o){ return Math.max(0, total(o) - paidOf(o)); }
+function payStatus(o){ const p = paidOf(o), t = total(o); return p <= 0 ? 'Belum bayar' : p < t ? 'DP' : 'Lunas'; }
+function payPill(o){ const s = payStatus(o); const c = s==='Lunas'?'ok':s==='DP'?'warn':'bad'; const pend = pendingOf(o) ? ' <span class="pill y">Bukti baru</span>' : ''; return `<span class="pill ${c}"><span class="dot"></span>${s}</span>${pend}`; }
+function stagePill(o){ const s = STAGES[o.stage]; const cls = o.stage === SI.selesai ? 'k' : 'y'; return `<span class="pill ${o.stage===SI.selesai?'k':''} ${o.stage<SI.selesai?'':''}" style="${o.stage<SI.selesai?'background:#F0F0EC':''}">${s.n}</span>`; }
+function stageName(o){ return STAGES[o.stage].n; }
+function pctStage(o){ return Math.round((o.stage) / (STAGES.length-1) * 100); }
+function curPcs(o){ const k = STAGES[o.stage].k; return STAGES[o.stage].pcs ? o.prog[k] : null; }
+function nextDeadline(o){ if (o.stage < SI.print) return {k:'Print-press', d:o.dl.pp}; if (o.stage <= SI.press) return {k:'Print-press', d:o.dl.pp}; if (o.stage === SI.jahit) return {k:'Jahit', d:o.dl.jahit}; if (o.stage < SI.kirim) return {k:'Kirim', d:o.dl.kirim}; return null; }
+function isLate(o){ const n = nextDeadline(o); return n && o.stage >= SI.spj && toD(n.d) < toD(iso(TODAY)); }
+function dlPill(o){ const n = nextDeadline(o); if (!n || o.stage < SI.spj) return '<span class="mute small">—</span>'; const late = isLate(o); const today = n.d === iso(TODAY); return `<span class="pill ${late?'late':today?'y':''}">${late?'Terlambat · ':today?'Hari ini · ':''}${n.k} ${fmtDs(n.d)}</span>`; }
+function partyName(id){ const c = DB.customers.find(x=>x.id===id) || DB.resellers.find(x=>x.id===id); return c ? c.nama : '—'; }
+function party(id){ return DB.customers.find(x=>x.id===id) || DB.resellers.find(x=>x.id===id); }
+function invNo(o){ return 'INV-' + o.id.slice(4); }
+function feeOf(o){ if (!o.reseller) return 0; const r = DB.resellers.find(x=>x.id===o.reseller); return r ? r.fee * qty(o) : 0; }
+
+/* ---------- state ---------- */
+let DB, S;
+function loadState(){
+  try { const raw = localStorage.getItem('roddec_demo_v1'); if (raw) { const p = JSON.parse(raw); DB = p.DB; S = p.S; return; } } catch(e) {}
+  DB = buildData(); S = {role:null, view:null, sel:null, filter:'aktif', q:'', period:'2026-11', newOrder:null, qtab:null};
+}
+function save(){ try { localStorage.setItem('roddec_demo_v1', JSON.stringify({DB, S})); } catch(e) {} }
+function log(by, msg){ DB.audit.unshift({t: nowStamp(), by, msg}); }
+
+/* ---------- roles & nav ---------- */
+const ROLES = {
+  customer:{label:'Customer', who:'Bapak Hendra Gunawan', icon:'user', desc:'Pantau pesanan, ACC desain, bayar', nav:[['home','Beranda','home'],['orders','Pesanan','list'],['new','Pesan Baru','plus'],['bills','Tagihan','wallet'],['account','Akun','user']]},
+  reseller:{label:'Reseller', who:'Reseller Yusuf', icon:'users', desc:'Pesanan, link pantau, saldo fee', nav:[['home','Beranda','home'],['orders','Pesanan','list'],['new','Pesan Baru','plus'],['fee','Fee','coin'],['account','Akun','user']]},
+  admin:{label:'Admin / CS', who:'Rina', icon:'list', desc:'Kelola pesanan, SPJ, pembayaran', nav:[['dash','Ringkasan','home'],['orders','Pesanan','list'],['payments','Pembayaran','wallet'],['clients','Pelanggan','users']]},
+  produksi:{label:'Operator produksi', who:'Fajar', icon:'printer', desc:'Update print & press dari HP', nav:[['queue','Antrean','list'],['scan','Scan QR','qr'],['done','Riwayat','history']]},
+  vendor:{label:'Vendor jahit', who:'Pak Dadang', icon:'scissors', desc:'Hanya pekerjaan miliknya', nav:[['queue','Pekerjaan','list'],['scan','Scan QR','qr'],['done','Riwayat','history']]},
+  gudang:{label:'Gudang & kirim', who:'Wawan', icon:'truck', desc:'QC, foto produk, resi', nav:[['queue','Antrean','box'],['scan','Scan QR','qr'],['done','Riwayat','history']]},
+  owner:{label:'Owner', who:'Owner Roddec', icon:'chart', desc:'Dashboard, keuangan, audit', nav:[['dash','Dashboard','chart'],['orders','Pesanan','list'],['finance','Keuangan','wallet'],['prod','Produksi','printer'],['audit','Riwayat perubahan','history']]},
+};
+const ME = () => S.role === 'customer' ? 'c1' : S.role === 'reseller' ? 'r1' : null;
+function myOrders(){ const me = ME(); if (S.role === 'customer') return DB.orders.filter(o => o.pemesan === me); if (S.role === 'reseller') return DB.orders.filter(o => o.reseller === me); return DB.orders; }
+
+/* ---------- jersey mockup svg ---------- */
+let JC = 0;
+const SHIRT = 'M38 14 L50 9 Q60 19 70 9 L82 14 L106 34 L94 50 L84 43 L84 112 L36 112 L36 43 L26 50 L14 34 Z';
+function jersey(o, opts = {}){
+  const [a, b] = o.color, id = 'jc' + (JC++);
+  const long = /Panjang|Hoodie/.test(o.items[0].jenis);
+  const shape = long ? 'M38 14 L50 9 Q60 19 70 9 L82 14 L100 30 L112 98 L100 101 L86 52 L84 112 L36 112 L34 52 L20 101 L8 98 L20 30 Z' : SHIRT;
+  return `<svg viewBox="0 0 120 120" class="jsvg" aria-hidden="true"><defs><clipPath id="${id}"><path d="${shape}"/></clipPath></defs>
+  <path d="${shape}" fill="${a}"/>
+  <g clip-path="url(#${id})"><path d="M0 74 L120 34 L120 52 L0 92Z" fill="${b}"/><path d="M0 95 L120 55 L120 59 L0 99Z" fill="${b}" opacity=".55"/></g>
+  <path d="M50 9.5 Q60 21 70 9.5" fill="none" stroke="${b}" stroke-width="3.2"/>
+  ${opts.num ? `<text x="60" y="${opts.back ? 82 : 46}" text-anchor="middle" font-family="Chakra Petch, sans-serif" font-weight="700" font-size="${opts.back ? 30 : 10}" fill="${b}" stroke="${a}" stroke-width=".6">${opts.num}</text>` : ''}
+  <path d="${shape}" fill="none" stroke="rgba(0,0,0,.22)" stroke-width="1"/></svg>`;
+}
+function photoBlock(o){ return `<div class="photo"><span class="tag">Foto produk jadi</span><div style="width:44%">${jersey(o,{num:'RODDEC'})}</div><div style="width:44%">${jersey(o,{num:'10',back:true})}</div></div>`; }
+function qrSvg(seed){
+  let s = 0; for (const ch of seed) s = (s*31 + ch.charCodeAt(0)) % 2147483647; const r = () => { s = (s*16807) % 2147483647; return s / 2147483647; };
+  const n = 25, cells = [];
+  const finder = (x,y) => `<rect x="${x}" y="${y}" width="7" height="7" fill="#121212"/><rect x="${x+1}" y="${y+1}" width="5" height="5" fill="#fff"/><rect x="${x+2}" y="${y+2}" width="3" height="3" fill="#121212"/>`;
+  for (let y=0;y<n;y++) for (let x=0;x<n;x++){ const inF = (x<8&&y<8)||(x>16&&y<8)||(x<8&&y>16); if (!inF && r() < .48) cells.push(`<rect x="${x}" y="${y}" width="1" height="1"/>`); }
+  return `<svg viewBox="-1 -1 27 27" width="96" height="96" shape-rendering="crispEdges"><rect x="-1" y="-1" width="27" height="27" fill="#fff"/><g fill="#121212">${cells.join('')}</g>${finder(0,0)}${finder(18,0)}${finder(0,18)}</svg>`;
+}
+
+/* ---------- render core ---------- */
+function render(){
+  JC = 0;
+  const app = document.getElementById('app');
+  if (S.pantau) { app.innerHTML = viewPantau(); renderLayer(); return; }
+  app.innerHTML = S.role ? shell() : viewLogin();
+  renderLayer();
+  save();
+}
+let MODAL = null, TOAST = null, toastTimer = null;
+function renderLayer(){
+  const L = document.getElementById('layer');
+  let h = '';
+  if (S.sel && S.role && ['admin','owner'].includes(S.role)) h += drawerInternal(DB.orders.find(o=>o.id===S.sel));
+  if (S.sheet && S.role && ['produksi','vendor','gudang'].includes(S.role)) h += sheetWork(DB.orders.find(o=>o.id===S.sheet));
+  if (MODAL) h += `<div class="modal-wrap" data-act="closeModalBg"><div class="modal ${MODAL.wide?'wide':''} ${MODAL.printable?'printable':''}"><div class="modal-head"><h3>${MODAL.title}</h3><button class="iconbtn" data-act="closeModal" aria-label="Tutup">${IC.x}</button></div><div class="modal-body">${MODAL.body}</div>${MODAL.foot?`<div class="modal-foot">${MODAL.foot}</div>`:''}</div></div>`;
+  if (TOAST) h += `<div class="toast">${IC.check}<span>${TOAST}</span></div>`;
+  L.innerHTML = h;
+}
+function toast(msg){ TOAST = msg; renderLayer(); clearTimeout(toastTimer); toastTimer = setTimeout(()=>{ TOAST = null; renderLayer(); }, 2600); }
+function openModal(m){ MODAL = m; renderLayer(); }
+function closeModal(){ MODAL = null; renderLayer(); }
+
+function shell(){
+  const R = ROLES[S.role];
+  const view = S.view || R.nav[0][0];
+  const navItems = R.nav.map(([k,l,ic]) => { const b = badgeFor(k); return `<a class="${view===k?'on':''}" data-act="nav" data-v="${k}">${IC[ic]}<span>${l}</span>${b?`<span class="badge">${b}</span>`:''}</a>`; }).join('');
+  const bottom = R.nav.map(([k,l,ic]) => `<a class="${view===k?'on':''}" data-act="nav" data-v="${k}"><span class="bi">${IC[ic]}</span>${l.split(' ')[0]}</a>`).join('');
+  const {title, sub, body, action} = viewFor(view);
+  return `<div class="shell">
+    <aside class="side"><div class="logo"><img src="${LOGO_W}" alt="Roddec"></div><nav class="nav">${navItems}</nav>
+      <div class="me"><div class="avatar">${initials(R.who)}</div><div class="grow"><div class="n">${esc(R.who)}</div><div class="r">${R.label}</div></div><button class="iconbtn" style="background:#1e1e1e;border-color:#2a2a2a;color:#ddd" data-act="logout" title="Keluar">${IC.out}</button></div>
+    </aside>
+    <main class="main">
+      <div class="mtop"><img src="${ICON_W}" alt=""><span class="t">${title}</span><div class="avatar" data-act="logout" title="Keluar">${initials(R.who)}</div></div>
+      <div class="topbar"><div class="grow"><h1 class="hide-m">${title}</h1>${sub?`<div class="sub">${sub}</div>`:''}</div>${action||''}</div>
+      <div class="content">${body}</div>
+    </main>
+    <nav class="bottomnav">${bottom}</nav>
+  </div>`;
+}
+function badgeFor(k){
+  if (S.role === 'admin' && k === 'payments') { const n = DB.orders.filter(o=>pendingOf(o)>0).length; return n || ''; }
+  if (S.role === 'admin' && k === 'orders') { const n = DB.orders.filter(o=>o.stage===0).length; return n || ''; }
+  if (S.role === 'customer' && k === 'orders') { const n = myOrders().filter(o=>o.stage===SI.acc && o.acc==='menunggu').length; return n || ''; }
+  return '';
+}
+function viewFor(v){
+  const r = S.role;
+  if (r === 'customer' || r === 'reseller') {
+    if (S.detail) return viewOrderCustomer(DB.orders.find(o=>o.id===S.detail));
+    if (v === 'home') return viewCustHome();
+    if (v === 'orders') return viewCustOrders();
+    if (v === 'new') return viewNewOrder();
+    if (v === 'bills') return viewBills();
+    if (v === 'fee') return viewFee();
+    if (v === 'account') return viewAccount();
+  }
+  if (r === 'admin') {
+    if (v === 'dash') return viewAdminDash();
+    if (v === 'orders') return viewOrdersTable(false);
+    if (v === 'payments') return viewPayments();
+    if (v === 'clients') return viewClients();
+  }
+  if (r === 'owner') {
+    if (v === 'dash') return viewOwnerDash();
+    if (v === 'orders') return viewOrdersTable(true);
+    if (v === 'finance') return viewFinance();
+    if (v === 'prod') return viewProd();
+    if (v === 'audit') return viewAudit();
+  }
+  if (['produksi','vendor','gudang'].includes(r)) {
+    if (v === 'queue') return viewQueue();
+    if (v === 'scan') return viewScan();
+    if (v === 'done') return viewDone();
+  }
+  return {title:'—', body:''};
+}
+
+/* =========================================================
+   LOGIN
+   ========================================================= */
+function viewLogin(){
+  const roles = Object.entries(ROLES).map(([k,r]) => `<button class="role-btn" data-act="login" data-role="${k}"><span class="ic">${IC[r.icon]}</span><span><b>${r.label}</b><span>${r.desc}</span></span></button>`).join('');
+  return `<div class="login">
+    <section class="login-brand"><div class="disc"></div><div class="disc b"></div>
+      <img src="${LOGO_B}" alt="Roddec">
+      <div style="position:relative"><h1>Pantau pesanan jersey Anda, dari desain sampai di tangan.</h1><p>Sistem pesanan dan produksi Roddec: satu tempat untuk customer, reseller, tim produksi, dan owner.</p></div>
+    </section>
+    <section class="login-form"><div class="login-card">
+      <h2>Masuk</h2><div class="mute" style="margin-bottom:20px">Gunakan nomor WhatsApp yang terdaftar.</div>
+      <div class="field"><label>Nomor WhatsApp</label><input class="input" placeholder="08xx-xxxx-xxxx" inputmode="tel" value="0812-0000-1101"></div>
+      <div class="field"><label>PIN</label><input class="input" type="password" placeholder="6 digit" value="123456" inputmode="numeric"></div>
+      <button class="btn pri block" data-act="login" data-role="customer">Masuk</button>
+      <div class="row between small" style="margin-top:10px"><a class="mute" href="#" onclick="return false">Lupa PIN? Kirim OTP ke WhatsApp</a><a href="#" onclick="return false" style="font-weight:600">Daftar</a></div>
+      <div class="divider">MODE DEMO · MASUK SEBAGAI</div>
+      <div class="roles">${roles}</div>
+      <div class="guide"><b>Coba alur lengkapnya:</b><ol>
+        <li><b>Customer</b>: buka pesanan "Jersey Gowes", setujui desain, lalu unggah bukti DP.</li>
+        <li><b>Admin</b>: verifikasi pembayaran di menu Pembayaran, lalu terbitkan SPJ.</li>
+        <li><b>Operator produksi</b>: catat pcs selesai print dan press.</li>
+        <li>Kembali ke <b>Customer</b>: progresnya sudah berubah.</li></ol></div>
+    </div></section>
+  </div>`;
+}
+
+/* =========================================================
+   CUSTOMER & RESELLER
+   ========================================================= */
+function orderCardCust(o){
+  const s = STAGES[o.stage];
+  const pcs = curPcs(o);
+  const need = o.stage === SI.acc && o.acc === 'menunggu';
+  const hst = STAGES.map((_,i) => `<i class="${i<o.stage?'d':i===o.stage?'n':''}"></i>`).join('');
+  return `<div class="card ocard" data-act="openDetail" data-id="${o.id}">
+    <div class="thumb">${jersey(o)}</div>
+    <div class="grow">
+      <div class="row between"><div class="tiny mute">${o.spj ? 'SPJ ' + o.spj : o.id} · ${fmtD(o.tgl)}</div>${need?'<span class="pill y">Perlu tindakan</span>':''}</div>
+      <div style="font-weight:600;margin:2px 0 2px">${esc(o.nama)}</div>
+      <div class="small mute">${o.items[0].jenis} · ${o.items[0].bahan} · ${qty(o)} pcs${S.role==='reseller'?` · ${esc(partyName(o.pemesan) === partyName(o.reseller) ? 'atas nama Anda' : partyName(o.pemesan))}`:''}</div>
+      <div class="row between" style="margin-top:8px"><b class="small">${s.n}${pcs!==null?` · ${pcs}/${qty(o)} pcs`:''}</b>${payPill(o)}</div>
+      <div class="hsteps">${hst}</div>
+    </div></div>`;
+}
+function viewCustHome(){
+  const mine = myOrders();
+  const active = mine.filter(o => o.stage < SI.selesai);
+  const need = mine.filter(o => (o.stage===SI.acc && o.acc==='menunggu') || (o.stage===SI.kirim));
+  const bill = mine.reduce((a,o)=>a+sisa(o),0);
+  const R = ROLES[S.role];
+  const isRes = S.role === 'reseller';
+  const r = isRes ? DB.resellers.find(x=>x.id==='r1') : null;
+  const feeSaldo = isRes ? mine.filter(o=>payStatus(o)==='Lunas' && !o.feeCair).reduce((a,o)=>a+feeOf(o),0) : 0;
+  const tasks = need.map(o => o.stage===SI.acc
+    ? `<div class="banner" style="margin-bottom:10px"><div class="ic">${IC.eye}</div><div class="grow"><b>Desain menunggu persetujuan</b><div class="small">${esc(o.nama)}. Periksa mockup dan setujui agar produksi bisa dimulai.</div></div><button class="btn dark sm" data-act="openDetail" data-id="${o.id}">Lihat desain</button></div>`
+    : `<div class="banner gray" style="margin-bottom:10px"><div class="ic">${IC.truck}</div><div class="grow"><b>Pesanan sedang dikirim</b><div class="small">${esc(o.nama)} · ${o.resi.kurir} ${o.resi.no}</div></div><button class="btn sm" data-act="openDetail" data-id="${o.id}">Lacak</button></div>`).join('');
+  return {title: 'Beranda', sub: `Assalamu'alaikum, ${esc(R.who)}`, body: `
+    ${tasks}
+    <div class="grid g3 kpis" style="margin-bottom:6px">
+      <div class="card kpi hl"><div class="l">Pesanan berjalan</div><div class="v">${active.length}</div><div class="d">${active.reduce((a,o)=>a+qty(o),0)} pcs dalam proses</div></div>
+      <div class="card kpi"><div class="l">Sisa tagihan</div><div class="v">${rp(bill)}</div><div class="d">${mine.filter(o=>sisa(o)>0).length} pesanan belum lunas</div></div>
+      ${isRes ? `<div class="card kpi"><div class="l">Saldo fee siap cair</div><div class="v">${rp(feeSaldo)}</div><div class="d">Kode reseller <b>${r.kode}</b></div></div>`
+              : `<div class="card kpi"><div class="l">Total pesanan</div><div class="v">${mine.length}</div><div class="d">sejak bergabung</div></div>`}
+    </div>
+    <div class="sec-title"><h2>Pesanan berjalan</h2><button class="btn ghost sm" data-act="nav" data-v="orders">Lihat semua ${IC.arrow}</button></div>
+    <div class="grid g2">${active.slice(0,6).map(orderCardCust).join('') || emptyBox('Belum ada pesanan berjalan')}</div>
+    <div class="card" style="margin-top:14px;display:flex;gap:14px;align-items:center"><div class="avatar" style="width:44px;height:44px">${IC.plus}</div><div class="grow"><b>Mau pesan jersey lagi?</b><div class="small mute">Isi ukuran per orang dan unggah desain langsung dari HP.</div></div><button class="btn pri" data-act="nav" data-v="new">Pesan baru</button></div>
+  `};
+}
+function emptyBox(t){ return `<div class="card empty"><div class="ic">${IC.box}</div>${t}</div>`; }
+function viewCustOrders(){
+  const mine = myOrders();
+  const f = S.cfilter || 'aktif';
+  const list = f === 'aktif' ? mine.filter(o=>o.stage<SI.selesai) : f === 'selesai' ? mine.filter(o=>o.stage===SI.selesai) : mine;
+  const chips = [['aktif','Berjalan',mine.filter(o=>o.stage<SI.selesai).length],['selesai','Riwayat',mine.filter(o=>o.stage===SI.selesai).length],['semua','Semua',mine.length]]
+    .map(([k,l,c]) => `<button class="chip ${f===k?'on':''}" data-act="cfilter" data-f="${k}">${l}<span class="c">${c}</span></button>`).join('');
+  return {title:'Pesanan', sub: S.role==='reseller' ? 'Pesanan atas nama Anda dan dari kode reseller Anda' : 'Semua pesanan dan riwayatnya', body:`
+    <div class="chips" style="margin-bottom:14px">${chips}</div>
+    <div class="grid g2">${list.map(orderCardCust).join('') || emptyBox('Tidak ada pesanan')}</div>`};
+}
+function sizesHtml(it){ return `<div class="sizes">${SIZES.filter(s=>it.sizes[s]).map(s=>`<span class="sz">${s}<b>${it.sizes[s]}</b></span>`).join('')}</div>`; }
+function viewOrderCustomer(o){
+  if (!o) { S.detail = null; return viewCustHome(); }
+  const isRes = S.role === 'reseller';
+  const steps = STAGES.map((s,i) => {
+    const h = [...o.history].reverse().find(x=>x.s===i);
+    const st = i < o.stage ? 'done' : i === o.stage ? (o.stage===SI.selesai?'done':'now') : 'todo';
+    let m = h ? fmtDT(h.t) : (i === o.stage ? '' : s.desc);
+    if (i === o.stage && s.pcs) m = `${o.prog[s.k]} dari ${qty(o)} pcs selesai`;
+    if (i === SI.kirim && o.resi && i <= o.stage) m = `${o.resi.kurir} · ${o.resi.no}`;
+    if (i === SI.foto && o.stage === SI.foto) m = o.foto ? (sisa(o) > 0 ? 'Foto sudah diunggah · menunggu pelunasan untuk dikirim' : 'Foto sudah diunggah · segera dikirim') : 'Sedang difoto tim gudang';
+    if (i === SI.acc && o.stage === SI.acc) m = o.acc === 'menunggu' ? 'Menunggu persetujuan Anda' : o.acc === 'revisi' ? 'Revisi sedang dikerjakan desainer' : 'Disetujui. Menunggu DP agar SPJ terbit';
+    return `<div class="step ${st}"><div class="b">${st==='done'?IC.check:''}</div><div><div class="t">${s.n}</div><div class="m">${m}</div></div></div>`;
+  }).join('');
+  let action = '';
+  if (o.stage === SI.acc && o.acc === 'menunggu') action = `<div class="banner"><div class="ic">${IC.eye}</div><div class="grow"><b>Periksa desain Anda</b><div class="small">Jika sudah sesuai, setujui. Jika belum, tulis catatan revisi.</div></div></div>
+     <div class="row wrap"><button class="btn pri" data-act="accDesign" data-id="${o.id}">${IC.check} Setujui desain</button><button class="btn" data-act="reviseDesign" data-id="${o.id}">Minta revisi</button></div>`;
+  else if (o.stage <= SI.acc && o.acc === 'disetujui' && paidOf(o) <= 0) action = pendingOf(o) ? `<div class="banner gray"><div class="ic">${IC.clock}</div><div class="grow"><b>Bukti transfer sedang diverifikasi</b><div class="small">${rp(pendingOf(o))} · Admin akan memeriksa dalam jam kerja.</div></div></div>` : `<div class="banner"><div class="ic">${IC.wallet}</div><div class="grow"><b>Bayar DP untuk mulai produksi</b><div class="small">Minimal 30% atau ${rp(Math.ceil(total(o)*.3/1000)*1000)}</div></div><button class="btn dark sm" data-act="payModal" data-id="${o.id}">Unggah bukti</button></div>`;
+  else if (o.stage === SI.kirim) action = `<div class="banner gray"><div class="ic">${IC.truck}</div><div class="grow"><b>${o.resi.kurir}</b><div class="small num">Resi ${o.resi.no}</div></div><button class="btn sm" data-act="copyResi" data-v="${o.resi.no}">Salin resi</button></div><button class="btn pri" data-act="received" data-id="${o.id}">${IC.check} Pesanan sudah diterima</button>`;
+  else if (sisa(o) > 0 && o.stage >= SI.spj) action = pendingOf(o) ? `<div class="banner gray"><div class="ic">${IC.clock}</div><div class="grow"><b>Bukti transfer sedang diverifikasi</b><div class="small">${rp(pendingOf(o))}</div></div></div>` : `<div class="banner gray"><div class="ic">${IC.wallet}</div><div class="grow"><b>Sisa tagihan ${rp(sisa(o))}</b><div class="small">Pelunasan diperlukan sebelum barang dikirim.</div></div><button class="btn dark sm" data-act="payModal" data-id="${o.id}">Bayar</button></div>`;
+  const items = o.items.map(it => `<div class="list-row"><div class="grow"><b>${it.jenis}</b><div class="small mute">${it.bahan} · ${qtyItem(it)} pcs${isRes || S.role==='customer' ? ' × ' + rp(it.harga) : ''}</div><div style="margin-top:8px">${sizesHtml(it)}</div></div></div>`).join('');
+  const pays = o.payments.map(p => `<div class="list-row"><div class="grow"><div class="small"><b>${rp(p.jml)}</b> · ${p.metode}</div><div class="tiny mute">${fmtD(p.tgl)}</div></div>${p.status==='verified'?'<span class="pill ok"><span class="dot"></span>Terverifikasi</span>':'<span class="pill y">Menunggu verifikasi</span>'}</div>`).join('') || '<div class="small mute">Belum ada pembayaran.</div>';
+  return {title: o.nama, sub: `${o.spj ? 'SPJ ' + o.spj + ' · ' : ''}${o.id} · dipesan ${fmtD(o.tgl)}`, action: `<button class="btn sm" data-act="closeDetail">${IC.back}<span class="hide-m">Kembali</span></button>`, body: `
+    <div class="grid g-main">
+      <div class="col" style="gap:14px">
+        ${action ? `<div class="col" style="gap:10px">${action}</div>` : ''}
+        <div class="card"><div class="row between" style="margin-bottom:14px"><h3 style="margin:0">Progres pesanan</h3><span class="pill y">${pctStage(o)}%</span></div><div class="steps">${steps}</div></div>
+        ${o.foto ? `<div class="card"><h3>Foto produk jadi</h3>${photoBlock(o)}<div class="tiny mute" style="margin-top:8px">Diunggah tim gudang setelah QC.</div></div>` : ''}
+      </div>
+      <div class="col" style="gap:14px">
+        <div class="card"><h3>Desain</h3><div class="mock"><div style="width:180px">${jersey(o,{num:'10',back:true})}</div></div>
+          <div class="small mute" style="margin-top:10px">${esc(o.catatan || 'Tanpa catatan')}</div>
+          ${o.revisi.length ? `<div class="tiny mute" style="margin-top:6px">Revisi: ${o.revisi.map(esc).join(' · ')}</div>`:''}
+        </div>
+        <div class="card"><h3>Rincian</h3>${items}</div>
+        <div class="card"><div class="row between"><h3 style="margin:0">Pembayaran</h3>${payPill(o)}</div>
+          <dl class="kv" style="margin:14px 0">
+            <dt>Subtotal</dt><dd>${rp(subtotal(o))}</dd><dt>Ongkir</dt><dd>${o.ongkir?rp(o.ongkir):'—'}</dd>
+            <dt><b style="color:var(--ink)">Total</b></dt><dd><b class="num">${rp(total(o))}</b></dd>
+            <dt>Sudah dibayar</dt><dd>${rp(paidOf(o))}</dd><dt><b style="color:var(--ink)">Sisa</b></dt><dd><b class="num">${rp(sisa(o))}</b></dd>
+          </dl>
+          ${pays}
+          <div class="row wrap" style="margin-top:12px">${sisa(o)>0 && !pendingOf(o) && o.acc==='disetujui' ? `<button class="btn dark sm" data-act="payModal" data-id="${o.id}">${IC.upload} Unggah bukti transfer</button>`:''}<button class="btn sm" data-act="invoice" data-id="${o.id}">${IC.file} Invoice</button></div>
+        </div>
+        ${isRes ? `<div class="card"><h3>Link pantau untuk pembeli</h3><div class="small mute" style="margin-bottom:10px">Pembeli Anda bisa melihat progres dan foto, tanpa harga dan tanpa data Roddec.</div><div class="row"><button class="btn sm" data-act="pantau" data-id="${o.id}">${IC.link} Buka link pantau</button></div></div>` : ''}
+      </div>
+    </div>`};
+}
+function viewNewOrder(){
+  const n = S.newOrder || (S.newOrder = {nama:'', jenis:'O-Neck Pendek', bahan:'Premium', sizes:{}, catatan:'', kode: S.role==='reseller' ? '' : '', desain:''});
+  const q = Object.values(n.sizes).reduce((a,b)=>a+(+b||0),0);
+  const price = JENIS[n.jenis] + BAHAN[n.bahan];
+  const r = DB.resellers.find(x=>x.kode.toLowerCase() === (n.kode||'').trim().toLowerCase());
+  return {title:'Pesan baru', sub:'Fase 2 · customer dan reseller bisa memesan langsung dari aplikasi', body:`
+   <div class="grid g-main">
+    <div class="card">
+      <div class="field"><label>Nama pesanan</label><input class="input" data-nf="nama" value="${esc(n.nama)}" placeholder="Contoh: Jersey Futsal Kantor"></div>
+      <div class="grid g2"><div class="field"><label>Jenis</label><select class="input" data-nf="jenis">${Object.keys(JENIS).map(k=>`<option ${k===n.jenis?'selected':''}>${k}</option>`).join('')}</select></div>
+      <div class="field"><label>Bahan</label><select class="input" data-nf="bahan">${Object.keys(BAHAN).map(k=>`<option ${k===n.bahan?'selected':''}>${k}</option>`).join('')}</select></div></div>
+      <div class="field"><label>Jumlah per ukuran</label><div class="sizegrid">${SIZES.map(s=>`<label>${s}<input class="input" type="number" min="0" inputmode="numeric" data-size="${s}" value="${n.sizes[s]||''}" placeholder="0"></label>`).join('')}</div></div>
+      <div class="field"><label>Desain</label><label class="btn" style="justify-content:flex-start;font-weight:500;white-space:normal;text-align:left">${IC.upload}<span id="dzname">${n.desain ? esc(n.desain) : 'Unggah file desain atau referensi (JPG, PNG, PDF, CDR)'}</span><input type="file" class="hide" data-act-change="desain"></label><div class="tiny mute">Belum punya desain? Kosongkan, tim desain Roddec akan membuatkan mockup.</div></div>
+      <div class="field"><label>Catatan</label><textarea class="input" data-nf="catatan" placeholder="Nama dan nomor punggung, posisi logo, label custom, dll.">${esc(n.catatan)}</textarea></div>
+      ${S.role==='customer' ? `<div class="field"><label>Kode reseller (jika ada)</label><input class="input" data-nf="kode" value="${esc(n.kode)}" placeholder="Contoh: DNA10">${n.kode ? `<div class="tiny" style="color:${r?'var(--ok)':'var(--bad)'}">${r ? 'Kode valid · ' + esc(r.nama) : 'Kode tidak ditemukan'}</div>`:''}</div>`:''}
+    </div>
+    <div class="col" style="gap:14px">
+      <div class="card"><h3>Ringkasan</h3><div class="mock" style="margin-bottom:12px"><div style="width:130px">${jersey({color:['#121212','#FFF100'], items:[{jenis:n.jenis}], id:'x'})}</div></div>
+        <dl class="kv"><dt>Jenis</dt><dd>${n.jenis}</dd><dt>Bahan</dt><dd>${n.bahan}</dd><dt>Jumlah</dt><dd id="nqty">${q} pcs</dd><dt>Harga per pcs</dt><dd>${rp(price)}</dd>
+        <dt><b style="color:var(--ink)">Perkiraan total</b></dt><dd><b class="num" id="ntot">${rp(q*price)}</b></dd></dl>
+        <div class="tiny mute" style="margin-top:10px">Harga final dikonfirmasi admin setelah desain dicek. Ongkir dihitung saat pengiriman.</div>
+        <button class="btn pri block" style="margin-top:14px" data-act="submitOrder" ${q<1?'disabled':''} id="nsubmit">Kirim pesanan</button>
+      </div>
+      <div class="card"><div class="row" style="align-items:flex-start"><div class="banner gray" style="padding:0;background:none;border:0"><div class="ic">${IC.shield}</div></div><div class="small mute">Setelah dikirim, admin akan membuatkan mockup. Anda menyetujui desain di aplikasi, lalu membayar DP agar SPJ terbit.</div></div></div>
+    </div>
+   </div>`};
+}
+function viewBills(){
+  const mine = myOrders().filter(o=>sisa(o)>0 || pendingOf(o)>0);
+  const tot = mine.reduce((a,o)=>a+sisa(o),0);
+  return {title:'Tagihan', sub:'Pesanan yang belum lunas', body:`
+    <div class="card kpi hl" style="margin-bottom:14px"><div class="l">Total sisa tagihan</div><div class="v">${rp(tot)}</div><div class="d">Rekening pembayaran: BSI 0000 0000 00 a/n Roddec (contoh)</div></div>
+    <div class="col" style="gap:10px">${mine.map(o=>`<div class="card row" style="gap:14px"><div class="thumb" style="width:56px;height:56px">${jersey(o)}</div><div class="grow"><b>${esc(o.nama)}</b><div class="small mute">${invNo(o)} · total ${rp(total(o))} · dibayar ${rp(paidOf(o))}</div><div style="margin-top:6px">${payPill(o)}</div></div><div style="text-align:right"><div class="num" style="font-weight:700;font-size:16px">${rp(sisa(o))}</div><div class="row" style="justify-content:flex-end;margin-top:6px"><button class="btn sm" data-act="invoice" data-id="${o.id}">Invoice</button>${!pendingOf(o)&&o.acc==='disetujui'?`<button class="btn dark sm" data-act="payModal" data-id="${o.id}">Bayar</button>`:''}</div></div></div>`).join('') || emptyBox('Semua tagihan sudah lunas')}</div>`};
+}
+function viewFee(){
+  const r = DB.resellers.find(x=>x.id==='r1');
+  const mine = myOrders();
+  const ready = mine.filter(o=>payStatus(o)==='Lunas' && !o.feeCair);
+  const run = mine.filter(o=>payStatus(o)!=='Lunas');
+  const saldo = ready.reduce((a,o)=>a+feeOf(o),0);
+  const notes = DB.notaFee.filter(n=>n.reseller==='r1');
+  return {title:'Fee reseller', sub:`Kode ${r.kode} · fee ${rp(r.fee)} per pcs`, body:`
+    <div class="grid g3" style="margin-bottom:14px">
+      <div class="card kpi hl"><div class="l">Saldo siap cair</div><div class="v">${rp(saldo)}</div><div class="d">dari ${ready.length} pesanan lunas</div></div>
+      <div class="card kpi"><div class="l">Fee berjalan</div><div class="v">${rp(run.reduce((a,o)=>a+feeOf(o),0))}</div><div class="d">cair setelah pesanan lunas</div></div>
+      <div class="card kpi"><div class="l">Sudah dicairkan</div><div class="v">${rp(notes.reduce((a,n)=>a+n.jml,0))}</div><div class="d">ke ${r.bank}</div></div>
+    </div>
+    <div class="card" style="margin-bottom:14px"><h3>Bagikan kode reseller</h3><div class="small mute" style="margin-bottom:10px">Customer yang memesan sendiri dengan kode ini tetap membayar harga normal. Fee otomatis masuk ke saldo Anda.</div><div class="row"><div class="input num" style="width:auto;font-weight:700;letter-spacing:.08em">${r.kode}</div><button class="btn sm" data-act="copyResi" data-v="${r.kode}">Salin</button></div></div>
+    <div class="card"><h3>Nota fee</h3>${notes.map(n=>`<div class="list-row"><div class="grow"><b>${n.no}</b><div class="tiny mute">${fmtD(n.tgl)}</div></div><div class="num" style="font-weight:600">${rp(n.jml)}</div><span class="pill ok"><span class="dot"></span>${n.status}</span></div>`).join('')}</div>`};
+}
+function viewAccount(){
+  const p = party(ME());
+  return {title:'Akun', body:`<div class="grid g2">
+    <div class="card"><div class="row" style="margin-bottom:14px"><div class="avatar" style="width:48px;height:48px;font-size:16px">${initials(p.nama)}</div><div><b>${esc(p.nama)}</b><div class="small mute">${S.role==='reseller'?'Reseller':'Customer'} · ${p.kota}</div></div></div>
+      <dl class="kv"><dt>WhatsApp</dt><dd>${p.hp}</dd><dt>Kota</dt><dd>${p.kota}</dd>${S.role==='reseller'?`<dt>Rekening fee</dt><dd>${p.bank}</dd>`:''}</dl></div>
+    <div class="card"><h3>Keamanan</h3><div class="list-row"><div class="grow">Ganti PIN</div><button class="btn sm">Ubah</button></div><div class="list-row"><div class="grow">Notifikasi WhatsApp<div class="tiny mute">Kabar setiap tahap penting</div></div><span class="pill ok"><span class="dot"></span>Aktif</span></div><div class="list-row"><div class="grow">Kebijakan privasi</div><button class="btn sm ghost">Baca</button></div><button class="btn block" style="margin-top:10px" data-act="logout">${IC.out} Keluar</button></div>
+  </div>`};
+}
+function viewPantau(){
+  const o = DB.orders.find(x=>x.id===S.pantau);
+  JC = 0;
+  const steps = STAGES.map((s,i) => { const st = i < o.stage ? 'done' : i === o.stage ? 'now' : 'todo'; const h = [...o.history].reverse().find(x=>x.s===i); return `<div class="step ${st}"><div class="b">${st==='done'?IC.check:''}</div><div><div class="t">${s.n}</div><div class="m">${h?fmtDT(h.t):''}</div></div></div>`; }).join('');
+  return `<div style="max-width:560px;margin:0 auto;padding:18px 16px 60px">
+    <div class="row between" style="margin-bottom:16px"><img src="${LOGO_B}" style="width:140px" alt="Roddec"><button class="btn sm" data-act="closePantau">${IC.x} Tutup</button></div>
+    <div class="banner gray" style="margin-bottom:12px"><div class="ic">${IC.link}</div><div class="small">Halaman pantau yang dibagikan reseller. Hanya progres dan foto, tanpa harga.</div></div>
+    <div class="card" style="margin-bottom:12px"><div class="row" style="gap:14px"><div class="thumb">${jersey(o)}</div><div><b style="font-size:16px">${esc(o.nama)}</b><div class="small mute">${o.items[0].jenis} · ${qty(o)} pcs</div></div></div></div>
+    <div class="card" style="margin-bottom:12px"><h3>Progres</h3><div class="steps">${steps}</div></div>
+    ${o.foto ? `<div class="card">${photoBlock(o)}</div>`:''}
+  </div>`;
+}
+
+/* =========================================================
+   ADMIN
+   ========================================================= */
+function viewAdminDash(){
+  const o = DB.orders;
+  const baru = o.filter(x=>x.stage===0);
+  const accWait = o.filter(x=>x.stage===SI.acc && x.acc==='menunggu');
+  const readySpj = o.filter(x=>x.stage===SI.acc && x.acc==='disetujui' && paidOf(x)>0);
+  const pend = o.filter(x=>pendingOf(x)>0);
+  const late = o.filter(isLate);
+  const prod = o.filter(x=>x.stage>=SI.spj && x.stage<SI.kirim);
+  const todo = [
+    ...baru.map(x=>({o:x, t:'Pesanan baru', a:'Buat mockup'})),
+    ...pend.map(x=>({o:x, t:'Bukti transfer masuk', a:'Verifikasi'})),
+    ...readySpj.map(x=>({o:x, t:'Desain disetujui & DP masuk', a:'Terbitkan SPJ'})),
+    ...late.map(x=>({o:x, t:'Melewati deadline', a:'Cek'})),
+  ];
+  return {title:'Ringkasan', sub:`${HARI[TODAY.getDay()]}, ${fmtD(iso(TODAY))}`, action:`<button class="btn pri" data-act="adminNew">${IC.plus}<span class="hide-m">Input pesanan</span></button>`, body:`
+    <div class="grid g4">
+      <div class="card kpi hl"><div class="l">Perlu tindakan</div><div class="v">${todo.length}</div><div class="d">pesanan baru, bukti bayar, SPJ</div></div>
+      <div class="card kpi"><div class="l">Dalam produksi</div><div class="v">${prod.length}</div><div class="d">${prod.reduce((a,x)=>a+qty(x),0)} pcs</div></div>
+      <div class="card kpi"><div class="l">Menunggu ACC customer</div><div class="v">${accWait.length}</div><div class="d">mockup sudah dikirim</div></div>
+      <div class="card kpi"><div class="l">Terlambat</div><div class="v" style="color:${late.length?'var(--bad)':'inherit'}">${late.length}</div><div class="d">melewati deadline tahap</div></div>
+    </div>
+    <div class="grid g-main" style="margin-top:14px">
+      <div class="card"><h3>Perlu tindakan</h3>${todo.map(x=>`<div class="list-row qcard" data-act="sel" data-id="${x.o.id}"><div class="thumb" style="width:44px;height:44px;border-radius:10px">${jersey(x.o)}</div><div class="grow"><b class="small">${esc(x.o.nama)}</b><div class="tiny mute">${x.t} · ${esc(partyName(x.o.pemesan))}</div></div><span class="btn sm">${x.a}</span></div>`).join('') || '<div class="small mute">Semua beres.</div>'}</div>
+      <div class="card"><h3>Antrean per tahap</h3>${STAGES.slice(0,9).map((s,i)=>{ const n = o.filter(x=>x.stage===i).length; const max = Math.max(...STAGES.map((_,j)=>o.filter(x=>x.stage===j).length),1); return `<div class="hbar"><span class="lab small">${s.n}</span><span class="track"><i class="${i>=3&&i<=5?'y':''}" style="width:${n/max*100}%"></i></span><span class="val">${n}</span></div>`; }).join('')}</div>
+    </div>`};
+}
+function viewOrdersTable(owner){
+  const f = S.filter || 'aktif';
+  const q = (S.q||'').toLowerCase();
+  let list = DB.orders;
+  const groups = {aktif: x=>x.stage<SI.selesai, baru: x=>x.stage<=SI.acc, produksi: x=>x.stage>=SI.spj&&x.stage<=SI.jahit, gudang: x=>x.stage>=SI.qc&&x.stage<=SI.kirim, selesai: x=>x.stage===SI.selesai, belum: x=>sisa(x)>0, telat: isLate};
+  const labels = {aktif:'Berjalan', baru:'Baru & ACC', produksi:'Produksi', gudang:'Gudang & kirim', selesai:'Selesai', belum:'Belum lunas', telat:'Terlambat'};
+  const chips = Object.keys(groups).map(k=>`<button class="chip ${f===k?'on':''}" data-act="filter" data-f="${k}">${labels[k]}<span class="c">${DB.orders.filter(groups[k]).length}</span></button>`).join('');
+  list = list.filter(groups[f]);
+  if (q) list = list.filter(x => (x.nama + ' ' + (x.spj||'') + ' ' + x.id + ' ' + partyName(x.pemesan)).toLowerCase().includes(q));
+  const rows = list.map(x => `<tr class="click" data-act="sel" data-id="${x.id}">
+      <td><div class="row"><div class="thumb hide-m" style="width:40px;height:40px;border-radius:9px">${jersey(x)}</div><div><b>${esc(x.nama)}</b><div class="tiny mute">${x.spj?'SPJ '+x.spj:x.id} · ${esc(partyName(x.pemesan))}${x.reseller?' · <b>reseller</b>':''}</div></div></div></td>
+      <td class="hm">${x.items[0].jenis}<div class="tiny mute">${x.items[0].bahan}</div></td>
+      <td class="r num hm">${qty(x)}</td>
+      <td><span class="pill" style="${x.stage===SI.selesai?'background:var(--ink);color:#fff':''}">${stageName(x)}${curPcs(x)!==null?` · ${curPcs(x)}/${qty(x)}`:''}</span></td>
+      <td class="hm">${payPill(x)}</td>
+      <td class="hm">${dlPill(x)}</td>
+      <td class="r num hm">${rp(total(x))}</td>
+    </tr>`).join('');
+  return {title:'Pesanan', sub:`${list.length} pesanan`, action: owner ? '' : `<button class="btn pri" data-act="adminNew">${IC.plus}<span class="hide-m">Input pesanan</span></button>`, body:`
+    <div class="row wrap" style="margin-bottom:12px"><div class="search"><span>${IC.search}</span><input class="input" placeholder="Cari nama pesanan, SPJ, pemesan…" value="${esc(S.q||'')}" data-act-input="q"></div></div>
+    <div class="chips" style="margin-bottom:14px">${chips}</div>
+    <div class="tblwrap"><table class="tbl resp"><thead><tr><th>Pesanan</th><th class="hm">Jenis</th><th class="r hm">Pcs</th><th>Tahap</th><th class="hm">Bayar</th><th class="hm">Deadline</th><th class="r hm">Total</th></tr></thead><tbody>${rows || `<tr><td colspan="7"><div class="empty">Tidak ada pesanan</div></td></tr>`}</tbody></table></div>`};
+}
+function drawerInternal(o){
+  if (!o) return '';
+  const owner = S.role === 'owner';
+  const s = STAGES[o.stage];
+  const p = party(o.pemesan);
+  let primary = '';
+  if (o.stage === 0) primary = `<button class="btn pri" data-act="sendMockup" data-id="${o.id}">${IC.upload} Unggah mockup & kirim ke customer</button>`;
+  else if (o.stage === SI.acc) {
+    const ok = o.acc === 'disetujui', dp = paidOf(o) > 0;
+    primary = `<div class="card flat" style="background:#fff"><div class="small" style="margin-bottom:10px"><b>Syarat terbit SPJ</b></div>
+      <div class="row small" style="margin-bottom:6px">${ok?`<span class="pill ok"><span class="dot"></span>Desain disetujui</span>`:`<span class="pill bad"><span class="dot"></span>Desain ${o.acc==='revisi'?'minta revisi':'belum disetujui'}</span>`}</div>
+      <div class="row small">${dp?`<span class="pill ok"><span class="dot"></span>DP masuk ${rp(paidOf(o))}</span>`:`<span class="pill bad"><span class="dot"></span>DP belum masuk</span>`}${pendingOf(o)?' <span class="pill y">ada bukti menunggu verifikasi</span>':''}</div>
+      <div class="row wrap" style="margin-top:12px">${ok&&dp?`<button class="btn pri" data-act="spjModal" data-id="${o.id}">${IC.file} Terbitkan SPJ</button>`:`<button class="btn" disabled>${IC.file} Terbitkan SPJ</button>`}${o.acc!=='disetujui'?`<button class="btn sm" data-act="sendMockup" data-id="${o.id}">Kirim ulang mockup</button>`:''}</div></div>`;
+  }
+  else if (o.stage < SI.selesai) primary = `<div class="banner gray"><div class="ic">${IC.clock}</div><div class="grow small"><b>${s.n}</b>${s.pcs?` · ${o.prog[s.k]} dari ${qty(o)} pcs`:''}<div class="tiny mute">Diperbarui oleh bagian ${s.k==='jahit'?'vendor jahit ('+o.vendor+')':['print','press','spj'].includes(s.k)?'produksi':'gudang'} dari HP mereka.</div></div><button class="btn sm" data-act="advance" data-id="${o.id}" title="Paksa maju satu tahap">Majukan</button></div>`;
+  const pays = o.payments.map(p => `<div class="list-row"><div class="grow"><div class="small"><b>${rp(p.jml)}</b> · ${p.metode}</div><div class="tiny mute">${fmtD(p.tgl)} · ${p.oleh}</div></div>${p.status==='verified'?'<span class="pill ok"><span class="dot"></span>Terverifikasi</span>':`<button class="btn sm" data-act="viewProof" data-id="${o.id}" data-p="${p.id}">Lihat bukti</button><button class="btn pri sm" data-act="verifyPay" data-id="${o.id}" data-p="${p.id}">Verifikasi</button>`}</div>`).join('') || '<div class="small mute">Belum ada pembayaran.</div>';
+  const hist = [...o.history].reverse().map(h=>`<div class="list-row"><span class="t">${fmtDT(h.t)}</span><div class="grow"><b>${STAGES[h.s].n}</b> <span class="mute">· ${esc(h.by)}</span></div></div>`).join('');
+  return `<div class="overlay" data-act="closeSelBg"><div class="drawer">
+    <div class="drawer-head"><button class="iconbtn" data-act="closeSel" aria-label="Tutup">${IC.x}</button><div class="grow"><div style="font-weight:700">${esc(o.nama)}</div><div class="tiny mute">${o.spj?'SPJ '+o.spj+' · ':''}${o.id} · ${o.lini} · sumber ${o.sumber}</div></div>${o.spj?`<button class="btn sm" data-act="printSpj" data-id="${o.id}">${IC.print2}<span class="hide-m">Cetak SPJ</span></button>`:''}</div>
+    <div class="drawer-body">
+      <div class="row wrap"><span class="pill y">${s.n}</span>${payPill(o)}${dlPill(o)}</div>
+      ${primary}
+      <div class="card"><div class="row" style="gap:14px;align-items:flex-start"><div class="mock" style="width:120px;padding:8px">${jersey(o,{num:'10',back:true})}</div><div class="grow"><dl class="kv"><dt>Pemesan</dt><dd>${esc(p.nama)}</dd><dt>WhatsApp</dt><dd>${p.hp}</dd>${o.reseller?`<dt>Reseller</dt><dd>${esc(partyName(o.reseller))}${o.viaKode?' (kode)':''}</dd>`:''}<dt>Printer</dt><dd>${o.printer||'—'}</dd><dt>Vendor jahit</dt><dd>${o.vendor||'—'}</dd></dl></div></div>
+        <div class="small mute" style="margin-top:10px">${esc(o.catatan||'Tanpa catatan')}</div></div>
+      <div class="card"><h3>Item & ukuran</h3>${o.items.map(it=>`<div class="row between small" style="margin-bottom:8px"><b>${it.jenis} · ${it.bahan}</b><span class="num">${qtyItem(it)} pcs × ${rp(it.harga)}</span></div>${sizesHtml(it)}`).join('')}
+        ${o.stage>=SI.spj?`<div class="grid g3" style="margin-top:14px">${['print','press','jahit'].map(k=>`<div><div class="tiny mute">${STAGES[SI[k]].n}</div><div class="num" style="font-weight:700">${o.prog[k]}/${qty(o)}</div><div class="prog ${o.prog[k]>=qty(o)?'':'y'}"><i style="width:${o.prog[k]/qty(o)*100}%"></i></div></div>`).join('')}</div>`:''}</div>
+      <div class="card"><div class="row between"><h3 style="margin:0">Pembayaran</h3><div class="row"><button class="btn sm" data-act="invoice" data-id="${o.id}">${IC.file} Invoice</button>${!owner||true?`<button class="btn sm" data-act="manualPay" data-id="${o.id}">${IC.plus} Catat</button>`:''}</div></div>
+        <dl class="kv" style="margin:12px 0"><dt>Total</dt><dd class="num">${rp(total(o))}</dd><dt>Dibayar</dt><dd class="num">${rp(paidOf(o))}</dd><dt><b style="color:var(--ink)">Sisa</b></dt><dd><b class="num">${rp(sisa(o))}</b></dd>${o.reseller?`<dt>Fee reseller</dt><dd class="num">${rp(feeOf(o))}${o.feeCair?' · cair':''}</dd>`:''}</dl>${pays}</div>
+      ${o.foto?`<div class="card"><h3>Foto produk jadi</h3>${photoBlock(o)}</div>`:''}
+      ${o.resi?`<div class="card"><h3>Pengiriman</h3><dl class="kv"><dt>Kurir</dt><dd>${o.resi.kurir}</dd><dt>Resi</dt><dd class="num">${o.resi.no}</dd></dl></div>`:''}
+      <div class="card audit"><h3>Riwayat</h3>${hist}</div>
+    </div></div></div>`;
+}
+function viewPayments(){
+  const pend = DB.orders.filter(o=>pendingOf(o)>0);
+  const recent = DB.orders.flatMap(o=>o.payments.filter(p=>p.status==='verified').map(p=>({o,p}))).sort((a,b)=>b.p.tgl.localeCompare(a.p.tgl)).slice(0,14);
+  return {title:'Pembayaran', sub:'Verifikasi bukti transfer dan catat pembayaran', body:`
+    <div class="sec-title" style="margin-top:0"><h2>Menunggu verifikasi</h2><span class="pill y">${pend.length}</span></div>
+    <div class="col" style="gap:10px">${pend.map(o=>o.payments.filter(p=>p.status==='pending').map(p=>`<div class="card row wrap" style="gap:14px"><div class="thumb" style="width:52px;height:52px">${jersey(o)}</div><div class="grow"><b>${esc(o.nama)}</b><div class="small mute">${esc(partyName(o.pemesan))} · ${p.metode} · ${fmtD(p.tgl)}</div><div class="small">Tagihan ${rp(total(o))} · sudah ${rp(paidOf(o))}</div></div><div class="num" style="font-size:18px;font-weight:700">${rp(p.jml)}</div><div class="row"><button class="btn sm" data-act="viewProof" data-id="${o.id}" data-p="${p.id}">Lihat bukti</button><button class="btn pri sm" data-act="verifyPay" data-id="${o.id}" data-p="${p.id}">${IC.check} Verifikasi</button></div></div>`).join('')).join('') || emptyBox('Tidak ada bukti yang menunggu')}</div>
+    <div class="sec-title"><h2>Pembayaran terakhir</h2></div>
+    <div class="tblwrap"><table class="tbl resp"><thead><tr><th>Tanggal</th><th>Pesanan</th><th class="hm">Metode</th><th class="r">Jumlah</th></tr></thead><tbody>${recent.map(({o,p})=>`<tr class="click" data-act="sel" data-id="${o.id}"><td class="small">${fmtD(p.tgl)}</td><td><b class="small">${esc(o.nama)}</b><div class="tiny mute">${esc(partyName(o.pemesan))}</div></td><td class="hm small">${p.metode}</td><td class="r num">${rp(p.jml)}</td></tr>`).join('')}</tbody></table></div>`};
+}
+function viewClients(){
+  const all = [...DB.resellers.map(r=>({...r, tipe:'Reseller'})), ...DB.customers.map(c=>({...c, tipe:'Customer'}))];
+  const rows = all.map(c=>{ const os = DB.orders.filter(o=>o.pemesan===c.id || o.reseller===c.id); return `<tr><td><div class="row"><div class="avatar" style="width:32px;height:32px;font-size:11px">${initials(c.nama)}</div><div><b class="small">${esc(c.nama)}</b><div class="tiny mute">${c.hp} · ${c.kota}</div></div></div></td><td>${c.tipe==='Reseller'?`<span class="pill k">Reseller · ${c.kode}</span>`:'<span class="pill">Customer</span>'}</td><td class="r num hm">${os.length}</td><td class="r num hm">${os.reduce((a,o)=>a+qty(o),0)}</td><td class="r num">${rp(os.reduce((a,o)=>a+sisa(o),0))}</td></tr>`; }).join('');
+  return {title:'Pelanggan', sub:`${DB.customers.length} customer · ${DB.resellers.length} reseller`, body:`<div class="tblwrap"><table class="tbl resp"><thead><tr><th>Nama</th><th>Tipe</th><th class="r hm">Pesanan</th><th class="r hm">Pcs</th><th class="r">Piutang</th></tr></thead><tbody>${rows}</tbody></table></div>`};
+}
+
+/* =========================================================
+   PRODUKSI / VENDOR / GUDANG
+   ========================================================= */
+function queueStages(){ if (S.role==='produksi') return ['spj','print','press']; if (S.role==='vendor') return ['jahit']; return ['qc','foto','kirim']; }
+function qFilter(k){ if (k==='foto') return o=>o.stage===SI.foto && !o.foto; if (k==='kirim') return o=>o.stage===SI.foto && o.foto; return o=>o.stage===SI[k]; }
+const QLABEL = {spj:'Siap print', print:'Print', press:'Press', jahit:'Jahit', qc:'QC & packing', foto:'Foto produk', kirim:'Siap kirim'};
+function queueList(){
+  const fs = queueStages().map(qFilter);
+  let l = DB.orders.filter(o=>fs.some(f=>f(o)));
+  if (S.role === 'vendor') l = l.filter(o=>o.vendor === STAFF.vendor.nama);
+  return l.sort((a,b)=>(nextDeadline(a)?.d||'').localeCompare(nextDeadline(b)?.d||''));
+}
+function viewQueue(){
+  const ks = queueStages();
+  const tab = S.qtab && ks.includes(S.qtab) ? S.qtab : (S.role==='produksi' ? 'print' : ks[0]);
+  const all = queueList();
+  const chips = ks.map(k=>`<button class="chip ${tab===k?'on':''}" data-act="qtab" data-f="${k}">${QLABEL[k]}<span class="c">${all.filter(qFilter(k)).length}</span></button>`).join('');
+  const list = all.filter(qFilter(tab));
+  const cards = list.map(o=>{ const s = STAGES[o.stage]; const pk = s.pcs ? s.k : null; const pc = pk ? o.prog[pk] : 0; return `<div class="card qcard" data-act="sheet" data-id="${o.id}">
+      <div class="row" style="gap:12px;align-items:flex-start"><div class="thumb" style="width:60px;height:60px">${jersey(o)}</div><div class="grow"><div class="row between wrap" style="gap:4px 8px"><b class="num" style="white-space:nowrap">SPJ ${o.spj}</b>${dlPill(o)}</div><div style="font-weight:600;margin-top:2px">${esc(o.nama)}</div><div class="small mute">${o.items[0].jenis} · ${o.items[0].bahan} · ${qty(o)} pcs${S.role==='produksi'?' · '+o.printer:''}</div>
+      ${pk?`<div class="row between tiny" style="margin-top:8px"><span>${pc} / ${qty(o)} pcs</span><span class="mute">${Math.round(pc/qty(o)*100)}%</span></div><div class="prog y"><i style="width:${pc/qty(o)*100}%"></i></div>`:''}
+      ${(o.stage===SI.foto && o.foto)? (sisa(o)>0?`<div style="margin-top:8px"><span class="pill bad"><span class="dot"></span>Menunggu pelunasan</span></div>`:`<div style="margin-top:8px"><span class="pill ok"><span class="dot"></span>Lunas · siap kirim</span></div>`):''}
+      </div></div></div>`; }).join('');
+  const who = STAFF[S.role];
+  return {title: S.role==='vendor'?'Pekerjaan saya':'Antrean', sub: `${who.nama} · ${who.label}${S.role==='vendor'?' · hanya SPJ yang ditugaskan kepada Anda':''}`, action:`<button class="btn dark" data-act="nav" data-v="scan">${IC.qr}<span class="hide-m">Scan QR</span></button>`, body:`
+    <div class="chips" style="margin-bottom:14px">${chips}</div>
+    <div class="grid g2">${cards || emptyBox('Antrean kosong. Alhamdulillah.')}</div>
+    <div class="banner gray" style="margin-top:16px"><div class="ic">${IC.shield}</div><div class="small">Tampilan ini sengaja tidak menampilkan harga, pembayaran, dan nomor HP customer.</div></div>`};
+}
+function sheetWork(o){
+  if (!o) return '';
+  const s = STAGES[o.stage];
+  const q = qty(o);
+  let body = '';
+  if (s.pcs) {
+    const v = S.pcsDraft ?? o.prog[s.k];
+    body = `<div class="card"><div class="small mute" style="margin-bottom:8px">Jumlah pcs selesai ${s.n.toLowerCase()}</div><div class="row wrap" style="gap:16px"><div class="counter"><button data-act="pcs" data-d="-1">−</button><div class="v">${v}</div><button data-act="pcs" data-d="1">+</button></div><div class="mute">dari <b class="num" style="color:var(--ink)">${q}</b> pcs</div></div>
+      <div class="row wrap" style="margin-top:14px"><button class="btn" data-act="pcsAll">Semua selesai</button><button class="btn pri" data-act="pcsSave" data-id="${o.id}">${IC.check} Simpan</button></div>
+      <div class="tiny mute" style="margin-top:10px">Jika semua pcs selesai, pesanan otomatis pindah ke tahap ${STAGES[o.stage+1].n.toLowerCase()}.</div></div>`;
+  } else if (s.k === 'spj') {
+    body = `<div class="card"><div class="small" style="margin-bottom:12px">SPJ sudah terbit dan masuk antrean <b>${o.printer}</b>.</div><button class="btn pri block" data-act="startPrint" data-id="${o.id}">${IC.printer} Mulai print</button></div>`;
+  } else if (s.k === 'qc') {
+    body = `<div class="card"><div class="small" style="margin-bottom:12px">Periksa jumlah (${q} pcs), ukuran, sablon nama, dan jahitan.</div><button class="btn pri block" data-act="qcPass" data-id="${o.id}">${IC.check} Lolos QC & sudah dikemas</button></div>`;
+  } else if (s.k === 'foto' && o.foto) {
+    body = `<div class="card" style="padding:12px">${photoBlock(o)}</div>` + (sisa(o) > 0 ? `<div class="banner"><div class="ic">${IC.alert}</div><div class="grow small"><b>Belum bisa dikirim</b><div>Sisa tagihan ${S.role==='gudang'?'':''}belum lunas. Admin dan customer sudah diberi tahu.</div></div></div>`
+      : `<div class="card"><div class="field"><label>Kurir</label><select class="input" id="kurir">${KURIR.map(k=>`<option>${k}</option>`).join('')}</select></div><div class="field"><label>Nomor resi</label><input class="input num" id="resi" placeholder="Scan atau ketik nomor resi" value="JT${Math.floor(100000000+Math.random()*899999999)}"></div><button class="btn pri block" data-act="ship" data-id="${o.id}">${IC.truck} Tandai dikirim</button></div>`);
+  } else if (s.k === 'foto') {
+    body = `<div class="card"><label class="btn block" style="padding:22px;border-style:dashed">${IC.camera} Ambil / unggah foto produk<input type="file" accept="image/*" class="hide" data-act-change="foto" data-id="${o.id}"></label><div class="tiny mute" style="margin-top:8px">Foto langsung terlihat oleh customer.</div><button class="btn pri block" style="margin-top:10px" data-act="fotoDone" data-id="${o.id}">${IC.upload} Unggah contoh foto</button></div>`;
+  } else if (s.k === 'kirim') {
+    body = sisa(o) > 0 ? `<div class="banner"><div class="ic">${IC.alert}</div><div class="grow small"><b>Belum bisa dikirim</b><div>Sisa tagihan belum lunas. Admin sudah diberi tahu.</div></div></div>`
+      : `<div class="card"><div class="field"><label>Kurir</label><select class="input" id="kurir">${KURIR.map(k=>`<option>${k}</option>`).join('')}</select></div><div class="field"><label>Nomor resi</label><input class="input num" id="resi" placeholder="Scan atau ketik nomor resi" value="JT${Math.floor(100000000+Math.random()*899999999)}"></div><button class="btn pri block" data-act="ship" data-id="${o.id}">${IC.truck} Tandai dikirim</button></div>`;
+  }
+  return `<div class="overlay" data-act="closeSheetBg"><div class="drawer">
+    <div class="drawer-head"><button class="iconbtn" data-act="closeSheet">${IC.x}</button><div class="grow"><div style="font-weight:700" class="num">SPJ ${o.spj}</div><div class="tiny mute">${esc(o.nama)}</div></div><span class="pill y">${s.n}</span></div>
+    <div class="drawer-body">
+      <div class="card"><div class="row" style="gap:14px;align-items:flex-start"><div class="mock" style="width:130px;padding:8px">${jersey(o,{num:'10',back:true})}</div><div class="grow"><dl class="kv"><dt>Jenis</dt><dd>${o.items[0].jenis}</dd><dt>Bahan</dt><dd>${o.items[0].bahan}</dd><dt>Total</dt><dd>${q} pcs</dd><dt>Printer</dt><dd>${o.printer}</dd><dt>Jahit</dt><dd>${o.vendor}</dd></dl>${dlPill(o)}</div></div>
+      <div style="margin-top:12px">${o.items.map(sizesHtml).join('')}</div><div class="small" style="margin-top:10px;background:var(--y-soft);border-radius:10px;padding:9px 11px"><b>Catatan:</b> ${esc(o.catatan||'—')}</div></div>
+      ${body}
+    </div></div></div>`;
+}
+function viewScan(){
+  const list = queueList();
+  return {title:'Scan QR', sub:'Arahkan kamera ke kode QR di lembar SPJ', body:`
+    <div class="card" style="max-width:520px;margin:0 auto;text-align:center">
+      <div style="background:#121212;border-radius:16px;aspect-ratio:1/1;max-width:340px;margin:0 auto;position:relative;display:grid;place-items:center;overflow:hidden">
+        <div style="width:62%;aspect-ratio:1/1;border:3px solid var(--y);border-radius:18px;box-shadow:0 0 0 999px rgba(0,0,0,.35)"></div>
+        <div style="position:absolute;left:19%;right:19%;height:2px;background:var(--y);top:50%;animation:scan 2s ease-in-out infinite alternate"></div>
+        <div style="position:absolute;bottom:14px;left:0;right:0;color:#ddd;font-size:12px">Kamera (simulasi demo)</div>
+      </div>
+      <div class="small mute" style="margin:14px 0 8px">Simulasi: pilih SPJ yang "terbaca" kamera</div>
+      <div class="col">${list.slice(0,5).map(o=>`<button class="btn" data-act="sheet" data-id="${o.id}" style="justify-content:space-between"><span class="num">SPJ ${o.spj}</span><span class="small mute">${esc(o.nama)}</span></button>`).join('') || '<div class="small mute">Tidak ada SPJ di antrean Anda.</div>'}</div>
+    </div><style>@keyframes scan{from{top:22%}to{top:78%}}</style>`};
+}
+function viewDone(){
+  const who = S.role==='vendor' ? STAFF.vendor.nama : S.role==='produksi' ? 'Fajar' : 'Wawan';
+  const rows = DB.audit.filter(a=>a.by.includes(who)).slice(0,20);
+  return {title:'Riwayat', sub:'Pekerjaan yang Anda catat', body:`<div class="card audit">${rows.map(a=>`<div class="list-row"><span class="t">${fmtDT(a.t)}</span><div class="grow">${esc(a.msg)}</div></div>`).join('') || '<div class="small mute">Belum ada catatan.</div>'}</div>`};
+}
+
+/* =========================================================
+   OWNER
+   ========================================================= */
+function periodOrders(){ return DB.orders.filter(o=>o.tgl.slice(0,7)===S.period); }
+function periodSelect(){ return `<select class="input" style="width:auto" data-act-change="period"><option value="2026-11" ${S.period==='2026-11'?'selected':''}>November 2026</option><option value="2026-12" ${S.period==='2026-12'?'selected':''}>Desember 2026</option></select>`; }
+function viewOwnerDash(){
+  const os = periodOrders();
+  const omzet = os.reduce((a,o)=>a+total(o),0);
+  const pcs = os.reduce((a,o)=>a+qty(o),0);
+  const lunas = os.filter(o=>payStatus(o)==='Lunas');
+  const piutang = os.reduce((a,o)=>a+sisa(o),0);
+  const masuk = os.reduce((a,o)=>a+paidOf(o),0);
+  // daily chart
+  const [y,m] = S.period.split('-').map(Number);
+  const days = new Date(y, m, 0).getDate();
+  const daily = Array.from({length:days},(_,i)=>{ const ds = `${S.period}-${d2(i+1)}`; return {d:i+1, ds, pcs: os.filter(o=>o.tgl===ds).reduce((a,o)=>a+qty(o),0), sun: new Date(y,m-1,i+1).getDay()===0}; });
+  const max = Math.max(...daily.map(x=>x.pcs), 10);
+  const W = 720, H = 200, bw = W/days;
+  const nice = Math.ceil(max/50)*50;
+  const ticks = [0, nice/2, nice];
+  const bars = daily.map((x,i)=>{ const h = x.pcs/nice*(H-30); const future = S.period==='2026-12' && x.d>TODAY.getDate(); return `<rect x="${i*bw+3+30}" y="${H-20-h}" width="${Math.max(bw-6,2)}" height="${h}" rx="3" fill="${x.ds===iso(TODAY)?'#FFF100':'#121212'}" ${x.ds===iso(TODAY)?'stroke="#121212" stroke-width="1"':''} opacity="${future?.25:1}"><title>${x.d} ${BULAN[m-1]}: ${x.pcs} pcs</title></rect>${(x.d===1||x.d%5===0)?`<text x="${i*bw+bw/2+30}" y="${H-4}" text-anchor="middle" font-size="10.5" fill="#8a8a85">${x.d}</text>`:''}`; }).join('');
+  const grid = ticks.map(t=>{ const yy = H-20-t/nice*(H-30); return `<line x1="30" x2="${W+30}" y1="${yy}" y2="${yy}" stroke="#ECECE8"/><text x="24" y="${yy+4}" text-anchor="end" font-size="10.5" fill="#8a8a85">${t}</text>`; }).join('');
+  // top reseller & bahan
+  const byRes = DB.resellers.map(r=>({n:r.nama, v: os.filter(o=>o.reseller===r.id).reduce((a,o)=>a+qty(o),0)})).sort((a,b)=>b.v-a.v);
+  const byBahan = Object.keys(BAHAN).map(b=>({n:b, v: os.filter(o=>o.items[0].bahan===b).reduce((a,o)=>a+qty(o),0)})).sort((a,b)=>b.v-a.v);
+  const bySumber = ['WhatsApp','Instagram','Aplikasi','Marketplace'].map(b=>({n:b, v: os.filter(o=>o.sumber===b).length})).sort((a,b)=>b.v-a.v);
+  const hb = (arr, unit='pcs', y=false) => { const mx = Math.max(...arr.map(x=>x.v),1); return arr.map(x=>`<div class="hbar"><span class="lab">${esc(x.n)}</span><span class="track"><i class="${y?'y':''}" style="width:${x.v/mx*100}%"></i></span><span class="val">${x.v}${unit?' <span class="tiny mute">'+unit+'</span>':''}</span></div>`).join(''); };
+  const topPiutang = os.filter(o=>sisa(o)>0).sort((a,b)=>sisa(b)-sisa(a)).slice(0,6);
+  return {title:'Dashboard', sub:'Ringkasan usaha, diperbarui otomatis dari semua bagian', action: periodSelect(), body:`
+    <div class="grid g4">
+      <div class="card kpi hl"><div class="l">Omzet</div><div class="v">${rpk(omzet)}</div><div class="d">${os.length} pesanan · ${pcs.toLocaleString('id-ID')} pcs</div></div>
+      <div class="card kpi"><div class="l">Uang masuk</div><div class="v">${rpk(masuk)}</div><div class="d">${lunas.length} pesanan lunas</div></div>
+      <div class="card kpi"><div class="l">Piutang</div><div class="v">${rpk(piutang)}</div><div class="d">${os.filter(o=>sisa(o)>0).length} pesanan belum lunas</div></div>
+      <div class="card kpi"><div class="l">Terlambat dari deadline</div><div class="v" style="color:${DB.orders.filter(isLate).length?'var(--bad)':'inherit'}">${DB.orders.filter(isLate).length}</div><div class="d">pesanan berjalan saat ini</div></div>
+    </div>
+    <div class="card chart" style="margin-top:14px"><div class="row between"><h3 style="margin:0">Produksi masuk per hari</h3><span class="tiny mute">pcs, berdasarkan tanggal pesanan</span></div><svg viewBox="0 0 ${W+40} ${H}" role="img" aria-label="Pcs per hari">${grid}${bars}</svg></div>
+    <div class="grid g3" style="margin-top:14px">
+      <div class="card"><h3>Top reseller</h3>${hb(byRes,'pcs',true)}</div>
+      <div class="card"><h3>Bahan terpopuler</h3>${hb(byBahan)}</div>
+      <div class="card"><h3>Sumber pesanan</h3>${hb(bySumber,'')}</div>
+    </div>
+    <div class="card" style="margin-top:14px"><div class="row between"><h3 style="margin:0">Piutang terbesar</h3><button class="btn ghost sm" data-act="nav" data-v="finance">Keuangan ${IC.arrow}</button></div>
+      <table class="tbl resp" style="margin-top:6px"><tbody>${topPiutang.map(o=>`<tr class="click" data-act="sel" data-id="${o.id}"><td><b class="small">${esc(o.nama)}</b><div class="tiny mute">${esc(partyName(o.pemesan))}</div></td><td class="hm"><span class="pill">${stageName(o)}</span></td><td class="r num">${rp(sisa(o))}</td></tr>`).join('')}</tbody></table></div>`};
+}
+function viewFinance(){
+  const os = periodOrders();
+  const st = ['Belum bayar','DP','Lunas'].map(s=>({s, n: os.filter(o=>payStatus(o)===s).length, v: os.filter(o=>payStatus(o)===s).reduce((a,o)=>a+sisa(o),0), t: os.filter(o=>payStatus(o)===s).reduce((a,o)=>a+total(o),0)}));
+  const feeReady = DB.resellers.map(r=>({r, v: DB.orders.filter(o=>o.reseller===r.id && payStatus(o)==='Lunas' && !o.feeCair).reduce((a,o)=>a+feeOf(o),0)}));
+  const pays = os.flatMap(o=>o.payments.filter(p=>p.status==='verified'));
+  return {title:'Keuangan', sub:'Pembayaran dicatat per transfer, sisa tagihan dihitung otomatis', action: periodSelect(), body:`
+    <div class="grid g3">${st.map(x=>`<div class="card kpi"><div class="l">${x.s}</div><div class="v">${x.n} <span class="small mute" style="font-family:var(--body);font-weight:500">pesanan</span></div><div class="d">Nilai ${rpk(x.t)}${x.s!=='Lunas'?' · sisa '+rpk(x.v):''}</div></div>`).join('')}</div>
+    <div class="grid g2" style="margin-top:14px">
+      <div class="card"><h3>Uang masuk per metode</h3>${['Transfer BSI','Transfer BCA','Tunai'].map(mt=>{ const v = pays.filter(p=>p.metode===mt).reduce((a,p)=>a+p.jml,0); const tot = pays.reduce((a,p)=>a+p.jml,0)||1; return `<div class="hbar"><span class="lab">${mt}</span><span class="track"><i style="width:${v/tot*100}%"></i></span><span class="val" style="width:96px">${rpk(v)}</span></div>`; }).join('')}</div>
+      <div class="card"><h3>Fee reseller siap cair</h3>${feeReady.map(x=>`<div class="list-row"><div class="avatar" style="width:30px;height:30px;font-size:11px">${initials(x.r.nama)}</div><div class="grow"><b class="small">${esc(x.r.nama)}</b><div class="tiny mute">${x.r.kode} · ${x.r.bank}</div></div><div class="num" style="font-weight:700">${rp(x.v)}</div><button class="btn sm" data-act="cairFee" data-r="${x.r.id}" ${x.v?'':'disabled'}>Cairkan</button></div>`).join('')}</div>
+    </div>
+    <div class="card" style="margin-top:14px"><h3>Nota fee terbit</h3>${DB.notaFee.map(n=>`<div class="list-row"><b class="num" style="width:80px">${n.no}</b><div class="grow small">${esc(partyName(n.reseller))}<div class="tiny mute">${fmtD(n.tgl)}</div></div><div class="num" style="font-weight:600">${rp(n.jml)}</div><span class="pill ok"><span class="dot"></span>${n.status}</span></div>`).join('')}</div>`};
+}
+function viewProd(){
+  const act = DB.orders.filter(o=>o.stage>=SI.spj && o.stage<SI.kirim);
+  const byVendor = VENDORS.map(v=>({n:v, v: act.filter(o=>o.vendor===v && o.stage<=SI.jahit).reduce((a,o)=>a+qty(o)-o.prog.jahit,0)}));
+  const byPrinter = PRINTERS.map(p=>({n:p, v: act.filter(o=>o.printer===p && o.stage<=SI.print).reduce((a,o)=>a+qty(o)-o.prog.print,0)}));
+  const stageCount = STAGES.slice(2,9).map(s=>({n:s.n, v: DB.orders.filter(o=>o.stage===SI[s.k]).reduce((a,o)=>a+qty(o),0)}));
+  const hb = (arr, y) => { const mx = Math.max(...arr.map(x=>x.v),1); return arr.map(x=>`<div class="hbar"><span class="lab">${esc(x.n)}</span><span class="track"><i class="${y?'y':''}" style="width:${x.v/mx*100}%"></i></span><span class="val">${x.v} <span class="tiny mute">pcs</span></span></div>`).join(''); };
+  const late = DB.orders.filter(isLate);
+  return {title:'Produksi', sub:'Beban kerja saat ini, dari data yang diisi tiap bagian', body:`
+    <div class="grid g3">
+      <div class="card"><h3>Pcs di tiap tahap</h3>${hb(stageCount, true)}</div>
+      <div class="card"><h3>Sisa antrean per printer</h3>${hb(byPrinter)}</div>
+      <div class="card"><h3>Sisa jahit per vendor</h3>${hb(byVendor)}<div class="tiny mute" style="margin-top:8px">Dipakai admin sebelum menugaskan SPJ baru.</div></div>
+    </div>
+    <div class="card" style="margin-top:14px"><h3>Terlambat dari deadline</h3>${late.map(o=>`<div class="list-row qcard" data-act="sel" data-id="${o.id}"><div class="grow"><b class="small">${esc(o.nama)}</b><div class="tiny mute">SPJ ${o.spj} · ${o.vendor} · ${o.printer}</div></div>${dlPill(o)}<span class="pill">${stageName(o)}</span></div>`).join('') || '<div class="small mute">Tidak ada yang terlambat.</div>'}</div>`};
+}
+function viewAudit(){
+  return {title:'Riwayat perubahan', sub:'Siapa mengubah apa dan kapan. Catatan ini tidak bisa dihapus.', body:`<div class="card audit">${DB.audit.slice(0,60).map(a=>`<div class="list-row"><span class="t">${fmtDT(a.t)}</span><div class="grow"><b>${esc(a.by)}</b> <span class="mute">·</span> ${esc(a.msg)}</div></div>`).join('')}</div>`};
+}
+
+/* =========================================================
+   DOCUMENTS
+   ========================================================= */
+function invoiceHtml(o){
+  const p = party(o.pemesan);
+  return `<div class="doc"><div class="dh"><img src="${LOGO_B}" alt="Roddec"><div style="text-align:right"><div class="h" style="font-size:20px;font-weight:700">INVOICE</div><div class="num">${invNo(o)}</div><div class="tiny mute">${fmtD(iso(TODAY))}</div></div></div>
+    <div class="row between wrap" style="margin-bottom:6px"><div><div class="tiny mute">Kepada</div><b>${esc(p.nama)}</b><div class="tiny">${p.hp}</div></div><div style="text-align:right"><div class="tiny mute">Pesanan</div><b>${esc(o.nama)}</b><div class="tiny">${o.spj?'SPJ '+o.spj:o.id}</div></div></div>
+    <table><thead><tr><th>Barang</th><th>Qty</th><th style="text-align:right">Harga</th><th style="text-align:right">Jumlah</th></tr></thead><tbody>${o.items.map(it=>`<tr><td>${it.jenis} · ${it.bahan}<div class="tiny mute">${SIZES.filter(s=>it.sizes[s]).map(s=>s+' '+it.sizes[s]).join(', ')}</div></td><td>${qtyItem(it)}</td><td style="text-align:right">${rp(it.harga)}</td><td style="text-align:right">${rp(qtyItem(it)*it.harga)}</td></tr>`).join('')}</tbody></table>
+    <div class="tot"><span>Subtotal</span><span class="num">${rp(subtotal(o))}</span><span>Ongkir</span><span class="num">${rp(o.ongkir||0)}</span><span>Total</span><span class="num">${rp(total(o))}</span><span>Dibayar</span><span class="num">${rp(paidOf(o))}</span><b>Sisa tagihan</b><span class="big">${rp(sisa(o))}</span></div>
+    <div class="tiny" style="margin-top:14px;background:var(--bg);border-radius:10px;padding:10px">Pembayaran ke rekening Roddec: <b>BSI 0000 0000 00</b> (contoh). Unggah bukti transfer di aplikasi agar tercatat otomatis.</div></div>`;
+}
+function spjHtml(o){
+  const it = o.items[0];
+  return `<div class="doc"><div class="dh"><img src="${LOGO_B}" alt="Roddec"><div style="text-align:right"><div class="h" style="font-size:22px;font-weight:700">SPJ ${o.spj}</div><div class="tiny">Masuk ${fmtD(o.tgl)} · ${o.lini}</div></div></div>
+    <div class="spj-dead"><div class="y"><span class="tiny">Deadline print-press</span><b>${fmtD(o.dl.pp)}</b></div><div><span class="tiny">Deadline jahit</span><b>${fmtD(o.dl.jahit)}</b></div><div><span class="tiny">Deadline kirim</span><b>${fmtD(o.dl.kirim)}</b></div></div>
+    <div class="spj-main"><div class="mock">${jersey(o,{num:'10',back:true})}</div><div class="grow"><div class="h" style="font-size:18px;font-weight:700">${esc(o.nama)}</div><div style="margin:4px 0 10px">${it.jenis} · <b>${it.bahan}</b></div>${sizesHtml(it)}<div class="h" style="margin-top:10px;font-size:16px;font-weight:700">Total ${qty(o)} pcs</div></div><div class="spj-qr">${qrSvg(o.id)}<div class="tiny mute">Scan untuk update</div></div></div>
+    <div style="margin-top:12px;background:var(--y);padding:10px;font-weight:600;text-align:center">${esc(o.catatan||'—')}</div>
+    <div class="grid g3" style="margin-top:10px;text-align:center"><div><div class="tiny mute">Printer</div><b>${o.printer}</b></div><div><div class="tiny mute">Vendor jahit</div><b>${o.vendor}</b></div><div><div class="tiny mute">Pemesan</div><b>${S.role==='owner'||S.role==='admin'?esc(partyName(o.pemesan)):'—'}</b></div></div></div>`;
+}
+
+/* =========================================================
+   ACTIONS
+   ========================================================= */
+function O(id){ return DB.orders.find(o=>o.id===id); }
+function setStage(o, i, by){ o.stage = i; o.history.push({s:i, t:nowStamp(), by}); }
+const ACT = {
+  login(d){ S.role = d.role; S.view = ROLES[d.role].nav[0][0]; S.detail = null; S.sel = null; S.sheet = null; render(); window.scrollTo(0,0); },
+  logout(){ S.role = null; S.detail = null; S.sel = null; S.sheet = null; render(); },
+  switchRole(){ S.role = null; S.detail = null; S.sel = null; S.sheet = null; S.pantau = null; MODAL = null; render(); window.scrollTo(0,0); },
+  resetDemo(){ try{ localStorage.removeItem('roddec_demo_v1'); }catch(e){} const role = S.role; DB = buildData(); S = {role, view: role?ROLES[role].nav[0][0]:null, filter:'aktif', q:'', period:'2026-11'}; MODAL = null; render(); toast('Data demo dikembalikan ke awal'); },
+  nav(d){ S.view = d.v; S.detail = null; S.sel = null; S.sheet = null; render(); window.scrollTo(0,0); },
+  openDetail(d){ S.detail = d.id; render(); window.scrollTo(0,0); },
+  closeDetail(){ S.detail = null; render(); },
+  cfilter(d){ S.cfilter = d.f; render(); },
+  filter(d){ S.filter = d.f; render(); },
+  qtab(d){ S.qtab = d.f; render(); },
+  sel(d){ S.sel = d.id; renderLayer(); save(); },
+  closeSel(){ S.sel = null; renderLayer(); save(); },
+  closeSelBg(d, el, e){ if (e.target === el) ACT.closeSel(); },
+  sheet(d){ S.sheet = d.id; S.pcsDraft = null; renderLayer(); },
+  closeSheet(){ S.sheet = null; S.pcsDraft = null; renderLayer(); },
+  closeSheetBg(d, el, e){ if (e.target === el) ACT.closeSheet(); },
+  closeModal(){ closeModal(); },
+  closeModalBg(d, el, e){ if (e.target === el) closeModal(); },
+  copyResi(d){ try{ navigator.clipboard.writeText(d.v); }catch(e){} toast('Disalin: ' + d.v); },
+  pantau(d){ S.pantau = d.id; render(); window.scrollTo(0,0); },
+  closePantau(){ S.pantau = null; render(); },
+  accDesign(d){ const o = O(d.id); o.acc = 'disetujui'; log(partyName(o.pemesan), `Menyetujui desain ${o.nama}`); render(); toast('Desain disetujui. Silakan bayar DP agar produksi dimulai.'); },
+  reviseDesign(d){ openModal({title:'Minta revisi desain', body:`<div class="field"><label>Catatan revisi</label><textarea class="input" id="revnote" placeholder="Contoh: warna oranye lebih gelap, logo dada kiri diperbesar"></textarea></div>`, foot:`<button class="btn" data-act="closeModal">Batal</button><button class="btn pri" data-act="reviseSend" data-id="${d.id}">Kirim revisi</button>`}); },
+  reviseSend(d){ const o = O(d.id); const n = document.getElementById('revnote').value.trim() || 'Revisi umum'; o.acc = 'revisi'; o.revisi.push(n); log(partyName(o.pemesan), `Meminta revisi desain ${o.nama}: ${n}`); closeModal(); render(); toast('Catatan revisi terkirim ke desainer'); },
+  payModal(d){ const o = O(d.id); const min = paidOf(o) > 0 ? sisa(o) : Math.ceil(total(o)*.3/1000)*1000; openModal({title:'Unggah bukti transfer', body:`
+      <div class="banner gray" style="margin-bottom:14px"><div class="ic">${IC.wallet}</div><div class="small">Transfer ke <b>BSI 0000 0000 00</b> a/n Roddec (contoh)<br>Sisa tagihan ${rp(sisa(o))}</div></div>
+      <div class="field"><label>Jumlah yang ditransfer</label><input class="input num" id="payamt" inputmode="numeric" value="${min}"></div>
+      <div class="field"><label>Bukti transfer</label><label class="btn" style="justify-content:flex-start;font-weight:500;border-style:dashed;padding:16px">${IC.upload}<span id="proofname">Pilih foto bukti transfer</span><input type="file" accept="image/*" class="hide" data-act-change="proof"></label></div>`,
+      foot:`<button class="btn" data-act="closeModal">Batal</button><button class="btn pri" data-act="paySend" data-id="${o.id}">Kirim bukti</button>`}); },
+  paySend(d){ const o = O(d.id); const v = parseInt(String(document.getElementById('payamt').value).replace(/\D/g,''),10) || 0; if (v <= 0) return; o.payments.push({id:'PAY-'+Math.floor(1000+Math.random()*8999), tgl: iso(TODAY), jml: v, metode:'Transfer BSI', status:'pending', bukti:true, oleh: partyName(o.pemesan)}); log(partyName(o.pemesan), `Mengunggah bukti transfer ${rp(v)} untuk ${o.nama}`); closeModal(); render(); toast('Bukti terkirim. Admin akan memverifikasi.'); },
+  received(d){ const o = O(d.id); setStage(o, SI.selesai, partyName(o.pemesan)); log(partyName(o.pemesan), `Mengonfirmasi ${o.nama} sudah diterima`); render(); toast('Terima kasih! Pesanan selesai.'); },
+  invoice(d){ const o = O(d.id); openModal({title:'Invoice', wide:true, printable:true, body: invoiceHtml(o), foot:`<button class="btn" data-act="closeModal">Tutup</button><button class="btn dark" onclick="window.print()">${IC.print2} Cetak / simpan PDF</button>`}); },
+  printSpj(d){ const o = O(d.id); openModal({title:'Lembar SPJ', wide:true, printable:true, body: spjHtml(o), foot:`<button class="btn" data-act="closeModal">Tutup</button><button class="btn dark" onclick="window.print()">${IC.print2} Cetak</button>`}); },
+  sendMockup(d){ const o = O(d.id); if (o.stage === 0) setStage(o, SI.acc, 'Admin Rina'); o.acc = 'menunggu'; log('Admin Rina', `Mengirim mockup ${o.nama} ke customer`); render(); toast('Mockup terkirim. Customer mendapat notifikasi WhatsApp.'); },
+  spjModal(d){ const o = O(d.id); openModal({title:'Terbitkan SPJ', body:`
+      <div class="small mute" style="margin-bottom:12px">Nomor SPJ dan deadline dibuat otomatis.</div>
+      <div class="grid g2"><div class="field"><label>Printer</label><select class="input" id="spjprinter">${PRINTERS.map(p=>`<option>${p}</option>`).join('')}</select></div>
+      <div class="field"><label>Vendor jahit</label><select class="input" id="spjvendor">${VENDORS.map(v=>{ const load = DB.orders.filter(x=>x.vendor===v && x.stage>=SI.spj && x.stage<=SI.jahit).reduce((a,x)=>a+qty(x)-x.prog.jahit,0); return `<option value="${v}">${v} · antre ${load} pcs</option>`; }).join('')}</select></div></div>
+      <dl class="kv" style="background:var(--bg);border-radius:10px;padding:12px"><dt>Nomor SPJ</dt><dd class="num">${DB.spjSeq+1}/2026</dd><dt>Deadline print-press</dt><dd>${fmtD(addDays(iso(TODAY),3))}</dd><dt>Deadline jahit</dt><dd>${fmtD(addDays(iso(TODAY),6))}</dd><dt>Deadline kirim</dt><dd>${fmtD(addDays(iso(TODAY),8))}</dd></dl>`,
+      foot:`<button class="btn" data-act="closeModal">Batal</button><button class="btn pri" data-act="spjIssue" data-id="${o.id}">Terbitkan</button>`}); },
+  spjIssue(d){ const o = O(d.id); o.printer = document.getElementById('spjprinter').value; o.vendor = document.getElementById('spjvendor').value; o.spj = (++DB.spjSeq) + '/2026'; o.dl = {pp:addDays(iso(TODAY),3), jahit:addDays(iso(TODAY),6), kirim:addDays(iso(TODAY),8)}; setStage(o, SI.spj, 'Admin Rina'); log('Admin Rina', `Menerbitkan SPJ ${o.spj} untuk ${o.nama} (${o.printer}, ${o.vendor})`); closeModal(); render(); toast(`SPJ ${o.spj} terbit dan masuk antrean ${o.printer}`); },
+  advance(d){ const o = O(d.id); if (o.stage >= SI.selesai) return; const by = S.role==='owner'?'Owner':'Admin Rina';
+    if (o.stage === SI.foto) { if (!o.foto) { o.foto = true; log(by, `Menandai foto produk ${o.nama} sudah diunggah`); render(); toast('Foto produk ditandai selesai'); return; } if (sisa(o) > 0) { toast('Belum lunas: barang belum boleh dikirim'); return; } o.resi = {kurir:'J&T Express', no:'JT'+Math.floor(100000000+Math.random()*899999999)}; }
+    const s = STAGES[o.stage]; if (s.pcs) o.prog[s.k] = qty(o);
+    setStage(o, o.stage+1, by); log(by, `Memajukan ${o.nama} ke tahap ${stageName(o)}`); render(); toast('Tahap dimajukan: ' + stageName(o)); },
+  verifyPay(d){ const o = O(d.id); const p = o.payments.find(x=>x.id===d.p); p.status = 'verified'; p.oleh = 'Admin Rina'; log('Admin Rina', `Memverifikasi pembayaran ${rp(p.jml)} untuk ${o.nama}`); closeModal(); render(); toast('Pembayaran terverifikasi. Customer mendapat notifikasi.'); },
+  viewProof(d){ const o = O(d.id); const p = o.payments.find(x=>x.id===d.p); openModal({title:'Bukti transfer', body:`<div style="background:linear-gradient(160deg,#0b5,#063);color:#fff;border-radius:14px;padding:18px;font-family:var(--head)"><div class="small" style="opacity:.8">Transfer berhasil (contoh)</div><div style="font-size:26px;font-weight:700;margin:6px 0">${rp(p.jml)}</div><div class="small">Ke BSI 0000 0000 00 · a/n Roddec</div><div class="small" style="opacity:.8;margin-top:8px">${fmtD(p.tgl)} · Ref ${p.id}</div></div><dl class="kv" style="margin-top:14px"><dt>Pesanan</dt><dd>${esc(o.nama)}</dd><dt>Pemesan</dt><dd>${esc(partyName(o.pemesan))}</dd><dt>Sisa setelah ini</dt><dd>${rp(Math.max(0,sisa(o)-p.jml))}</dd></dl>`, foot:`<button class="btn" data-act="closeModal">Tutup</button><button class="btn pri" data-act="verifyPay" data-id="${o.id}" data-p="${p.id}">${IC.check} Verifikasi</button>`}); },
+  manualPay(d){ const o = O(d.id); openModal({title:'Catat pembayaran', body:`<div class="field"><label>Jumlah</label><input class="input num" id="mpamt" value="${sisa(o)}"></div><div class="field"><label>Metode</label><select class="input" id="mpmet"><option>Transfer BSI</option><option>Transfer BCA</option><option>Tunai</option></select></div><div class="tiny mute">Satu transfer untuk beberapa SPJ cukup dicatat sekali, lalu dipilih SPJ mana saja yang dibayar (di sistem asli).</div>`, foot:`<button class="btn" data-act="closeModal">Batal</button><button class="btn pri" data-act="manualPaySave" data-id="${o.id}">Simpan</button>`}); },
+  manualPaySave(d){ const o = O(d.id); const v = parseInt(String(document.getElementById('mpamt').value).replace(/\D/g,''),10)||0; if (!v) return; o.payments.push({id:'PAY-'+Math.floor(1000+Math.random()*8999), tgl: iso(TODAY), jml:v, metode: document.getElementById('mpmet').value, status:'verified', bukti:false, oleh:'Admin Rina'}); log('Admin Rina', `Mencatat pembayaran ${rp(v)} untuk ${o.nama}`); closeModal(); render(); toast('Pembayaran tercatat'); },
+  adminNew(){ toast('Di sistem asli: form input pesanan untuk admin (sama dengan form pesan customer).'); },
+  cairFee(d){ const r = DB.resellers.find(x=>x.id===d.r); const os = DB.orders.filter(o=>o.reseller===r.id && payStatus(o)==='Lunas' && !o.feeCair); const v = os.reduce((a,o)=>a+feeOf(o),0); os.forEach(o=>o.feeCair = true); const no = 'FEE-' + (102 + DB.notaFee.length - 2); DB.notaFee.unshift({no, tgl: iso(TODAY), reseller: r.id, jml: v, status:'Cair'}); log('Owner', `Mencairkan fee ${r.nama} ${rp(v)} (${no})`); render(); toast(`${no} terbit untuk ${r.nama}`); },
+  startPrint(d){ const o = O(d.id); setStage(o, SI.print, 'Fajar (print)'); log('Fajar (print)', `Mulai print SPJ ${o.spj}`); S.pcsDraft = null; render(); toast('Mulai print'); },
+  pcs(d){ const o = O(S.sheet); const k = STAGES[o.stage].k; const v = (S.pcsDraft ?? o.prog[k]) + (+d.d); S.pcsDraft = Math.max(0, Math.min(qty(o), v)); renderLayer(); },
+  pcsAll(){ const o = O(S.sheet); S.pcsDraft = qty(o); renderLayer(); },
+  pcsSave(d){ const o = O(d.id); const s = STAGES[o.stage]; const v = S.pcsDraft ?? o.prog[s.k]; const before = o.prog[s.k]; o.prog[s.k] = v; const by = S.role==='vendor' ? STAFF.vendor.nama : `Fajar (${s.k})`; if (v !== before) log(by, `Mencatat ${v} pcs selesai ${s.n.toLowerCase()} pada SPJ ${o.spj} (${o.nama})`); let msg = `Tersimpan: ${v}/${qty(o)} pcs`; if (v >= qty(o)) { setStage(o, o.stage+1, by); msg = `Selesai ${s.n.toLowerCase()}. Pindah ke ${stageName(o)}`; } S.sheet = null; S.pcsDraft = null; render(); toast(msg); },
+  qcPass(d){ const o = O(d.id); setStage(o, SI.foto, 'Wawan (gudang)'); log('Wawan (gudang)', `QC lolos dan dikemas: ${o.nama}`); S.sheet = null; render(); toast('Lolos QC. Lanjut foto produk.'); },
+  fotoDone(d){ const o = O(d.id); o.foto = true; log('Wawan (gudang)', `Mengunggah foto produk ${o.nama}`); S.sheet = null; render(); toast(sisa(o) > 0 ? 'Foto terunggah. Menunggu pelunasan sebelum dikirim.' : 'Foto terunggah. Pesanan siap dikirim.'); },
+  ship(d){ const o = O(d.id); if (sisa(o) > 0) return; o.resi = {kurir: document.getElementById('kurir').value, no: document.getElementById('resi').value || 'JT000000000'}; setStage(o, SI.kirim, 'Wawan (gudang)'); log('Wawan (gudang)', `Mengirim ${o.nama} via ${o.resi.kurir} (${o.resi.no})`); S.sheet = null; render(); toast('Resi tersimpan. Customer mendapat notifikasi.'); },
+  submitOrder(){ const n = S.newOrder; const q = Object.values(n.sizes).reduce((a,b)=>a+(+b||0),0); if (!q) return; const me = ME(); const r = S.role==='reseller' ? DB.resellers.find(x=>x.id===me) : DB.resellers.find(x=>x.kode.toLowerCase()===(n.kode||'').trim().toLowerCase());
+    const sizes = {}; Object.entries(n.sizes).forEach(([k,v])=>{ if (+v>0) sizes[k] = +v; });
+    const o = {id:'ORD-'+(++DB.ordSeq), spj:null, tgl: iso(TODAY), pemesan: me, reseller: r ? r.id : null, viaKode: S.role==='customer' && !!r, nama: n.nama || 'Pesanan baru', items:[{jenis:n.jenis, bahan:n.bahan, sizes, harga: JENIS[n.jenis]+BAHAN[n.bahan]}], catatan: n.catatan, printer:null, vendor:null, stage:0, prog:{print:0,press:0,jahit:0}, history:[{s:0, t:nowStamp(), by: partyName(me) + ' (aplikasi)'}], payments:[], ongkir:0, resi:null, color: COLORS[Math.floor(Math.random()*COLORS.length)], acc:'belum', revisi:[], foto:false, sumber:'Aplikasi', lini:'Printing 1 & 2', feeCair:false, dl:{pp:addDays(iso(TODAY),3), jahit:addDays(iso(TODAY),6), kirim:addDays(iso(TODAY),8)}};
+    DB.orders.unshift(o); log(partyName(me), `Membuat pesanan baru ${o.nama} (${q} pcs) lewat aplikasi`); S.newOrder = null; S.view = 'orders'; S.detail = o.id; render(); window.scrollTo(0,0); toast('Pesanan terkirim. Admin akan membuatkan mockup.'); },
+};
+
+/* ---------- event wiring ---------- */
+document.addEventListener('click', e => {
+  const el = e.target.closest('[data-act]');
+  if (!el) return;
+  const fn = ACT[el.dataset.act];
+  if (fn) { if (el.tagName === 'A') e.preventDefault(); fn(el.dataset, el, e); }
+});
+document.addEventListener('input', e => {
+  const t = e.target;
+  if (t.dataset.size !== undefined && S.newOrder) {
+    S.newOrder.sizes[t.dataset.size] = t.value;
+    const q = Object.values(S.newOrder.sizes).reduce((a,b)=>a+(+b||0),0);
+    const price = JENIS[S.newOrder.jenis] + BAHAN[S.newOrder.bahan];
+    document.getElementById('nqty').textContent = q + ' pcs';
+    document.getElementById('ntot').textContent = rp(q*price);
+    document.getElementById('nsubmit').disabled = q < 1;
+    save();
+  }
+  if (t.dataset.nf && S.newOrder && t.tagName !== 'SELECT') { S.newOrder[t.dataset.nf] = t.value; if (t.dataset.nf === 'kode') { clearTimeout(window._kt); window._kt = setTimeout(()=>{ render(); const el = document.querySelector('[data-nf="kode"]'); if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); } }, 500); } save(); }
+  if (t.dataset.actInput === 'q') { S.q = t.value; clearTimeout(window._qt); window._qt = setTimeout(()=>{ render(); const el = document.querySelector('[data-act-input="q"]'); if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); } }, 250); }
+});
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.dataset.nf && S.newOrder && t.tagName === 'SELECT') { S.newOrder[t.dataset.nf] = t.value; render(); }
+  if (t.dataset.actChange === 'period') { S.period = t.value; render(); }
+  if (t.dataset.actChange === 'desain' && t.files[0]) { S.newOrder.desain = t.files[0].name; document.getElementById('dzname').textContent = t.files[0].name; save(); }
+  if (t.dataset.actChange === 'proof' && t.files[0]) { document.getElementById('proofname').textContent = t.files[0].name; }
+  if (t.dataset.actChange === 'foto' && t.files[0]) { ACT.fotoDone({id: t.dataset.id}); }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (MODAL) closeModal(); else if (S.sel) ACT.closeSel(); else if (S.sheet) ACT.closeSheet(); } });
+
+loadState();
+render();
+</script>
+</body>
+</html>
